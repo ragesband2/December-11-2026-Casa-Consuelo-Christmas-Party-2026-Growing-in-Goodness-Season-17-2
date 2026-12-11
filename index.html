@@ -1,0 +1,3146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casa Consuelo Christmas Party 2026 — Growing in Goodness (Season 17)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F7F3EA',
+            creamDark: '#EDE6D6',
+            evergreen: '#1B4332',
+            evergreenDark: '#102A1F',
+            cranberry: '#9B2226',
+            cranberryBright: '#C1292E',
+            antiqueGold: '#D4A373',
+            goldBright: '#E9C46A'
+          },
+          fontFamily: {
+            serifDisplay: ['"Playfair Display"', 'Georgia', 'serif'],
+            serifEditorial: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Vintage Paper Grain & Custom Festive Styling */
+    body {
+      background-color: #F7F3EA;
+      color: #1B4332;
+      background-image:
+        radial-gradient(rgba(212, 163, 115, 0.14) 1px, transparent 0),
+        radial-gradient(rgba(27, 67, 50, 0.06) 1px, transparent 0);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+      overflow-x: hidden;
+    }
+
+    /* Fullscreen Fireworks & Snow Canvases */
+    #fireworksCanvas, #snowCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    #snowCanvas { z-index: 30; }
+    #fireworksCanvas { z-index: 35; }
+
+    /* Twinkling Fairy Lights */
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+    .fairy-bulb {
+      animation: twinkle 1.8s infinite ease-in-out;
+    }
+    .fairy-bulb:nth-child(2n) { animation-delay: 0.4s; }
+    .fairy-bulb:nth-child(3n) { animation-delay: 0.9s; }
+    .fairy-bulb:nth-child(4n) { animation-delay: 1.3s; }
+
+    /* Poster Card Vintage Border */
+    .vintage-card {
+      background: #FCF9F2;
+      border: 2px solid #D4A373;
+      box-shadow: 0 12px 30px -10px rgba(27, 67, 50, 0.15);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #EDE6D6; }
+    ::-webkit-scrollbar-thumb { background: #1B4332; border-radius: 9999px; }
+
+    /* Winner Spotlight Pulse */
+    @keyframes goldGlow {
+      0%, 100% { box-shadow: 0 0 15px rgba(233, 196, 106, 0.4); }
+      50% { box-shadow: 0 0 32px rgba(193, 41, 46, 0.65); }
+    }
+    .winner-glow {
+      animation: goldGlow 2s infinite ease-in-out;
+    }
+
+    /* 2-Second Fireworks Glow Fade-Out for Dialog Boxes & Modals */
+    .dialog-firework-transition {
+      transition: opacity 2s ease, transform 2s ease, filter 2s ease, box-shadow 2s ease;
+    }
+    .dialog-firework-dissolve {
+      opacity: 0 !important;
+      transform: scale(1.07) translateY(-12px) !important;
+      filter: brightness(1.75) drop-shadow(0 0 38px rgba(233, 196, 106, 0.98)) drop-shadow(0 0 70px rgba(193, 41, 46, 0.85)) !important;
+      box-shadow: 0 0 65px 22px rgba(233, 196, 106, 0.95), 0 0 110px 45px rgba(193, 41, 46, 0.75) !important;
+      pointer-events: none !important;
+    }
+
+    /* Separated 20-Game Sidebar Drawer */
+    .sidebar-20-drawer {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-cranberry selection:text-cream">
+
+  <!-- Ambient Snow & Interactive Fireworks + Lusis Sparkler Canvases -->
+  <canvas id="snowCanvas"></canvas>
+  <canvas id="fireworksCanvas"></canvas>
+
+  <!-- SEPARATED SIDEBAR: 20 DISTINCT CASA CONSUELO CHRISTMAS GAMES -->
+  <aside id="sidebar20Games" class="sidebar-20-drawer fixed top-0 right-0 z-50 h-full w-80 sm:w-96 bg-evergreenDark text-cream border-l-4 border-antiqueGold shadow-2xl translate-x-full flex flex-col">
+    <div class="p-4 bg-evergreen border-b border-antiqueGold/40 flex items-center justify-between">
+      <div>
+        <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-goldBright">Separated Sidebar Arcade</span>
+        <h2 class="font-serifDisplay font-black text-xl text-white">🕹️ 20 Unique Dorm Games</h2>
+        <p class="text-[11px] text-cream/80">All 20 have different mechanics—no repeats!</p>
+      </div>
+      <button type="button" onclick="toggleSidebar20Games(false)" class="w-9 h-9 rounded-xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-lg flex items-center justify-center shadow">
+        &times;
+      </button>
+    </div>
+
+    <div id="sidebar20GamesList" class="flex-1 overflow-y-auto p-3 space-y-2.5">
+      <!-- Populated dynamically with 20 distinct games -->
+    </div>
+
+    <div class="p-3 bg-evergreenDark border-t border-antiqueGold/40 text-center text-[11px] text-goldBright font-semibold">
+      Casa Consuelo Season 17 • Dec 11, 2026
+    </div>
+  </aside>
+
+  <!-- Welcome Party Audio & Lusis Prompt Dialog (Closes with 2s Fireworks Glow Fade!) -->
+  <div id="welcomeModal" onclick="if(event.target===this) dismissDialogWithFireworks('welcomeModal')" class="dialog-firework-transition fixed inset-0 z-50 bg-evergreenDark/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div id="welcomeModalCard" onclick="dismissDialogWithFireworks('welcomeModal', true)" class="dialog-firework-transition cursor-pointer bg-cream border-4 border-antiqueGold rounded-3xl max-w-lg w-full p-6 sm:p-8 text-center shadow-2xl relative overflow-hidden">
+      <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-cranberry text-goldBright text-2xl font-serifDisplay font-bold border-2 border-antiqueGold mb-3 shadow-lg">
+        ✨
+      </div>
+      <p class="text-xs font-bold uppercase tracking-[0.25em] text-cranberry">Season 17 • Dec 11, 2026</p>
+      <h2 class="font-serifDisplay font-black text-2xl sm:text-3xl text-evergreen mt-1">
+        Welcome to Casa Consuelo!
+      </h2>
+      <p class="font-serifEditorial italic text-lg text-cranberry mt-1">
+        Growing in Goodness Christmas Party
+      </p>
+      <p class="text-xs sm:text-sm text-evergreen/85 mt-3 leading-relaxed">
+        Click anywhere on this card to ignite the <strong>Lusis Mouse Sparkler</strong>, unlock <strong>Christmas &amp; New Year Carols</strong>, and watch this dialog dissolve into <strong>2-second glowing fireworks</strong>!
+      </p>
+      <div class="mt-6 flex flex-wrap justify-center gap-3">
+        <button type="button" onclick="event.stopPropagation(); dismissDialogWithFireworks('welcomeModal', true)" class="px-6 py-3 rounded-2xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-sm shadow-lg transition border border-goldBright">
+          🎆 Enter &amp; Light the Lusis!
+        </button>
+        <button type="button" onclick="event.stopPropagation(); dismissDialogWithFireworks('welcomeModal', false)" class="px-5 py-3 rounded-2xl bg-evergreen hover:bg-evergreenDark text-cream font-semibold text-sm transition">
+          Close with Fireworks
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Toast / Notification Banner (Replaces alert()) -->
+  <div id="toastBanner" class="fixed top-20 right-4 z-50 max-w-sm transform translate-x-[120%] transition-transform duration-300 bg-evergreen text-cream border-2 border-antiqueGold rounded-2xl shadow-2xl p-4 flex items-start gap-3">
+    <span class="text-2xl">✨</span>
+    <div class="flex-1">
+      <p id="toastTitle" class="font-bold text-goldBright text-sm uppercase tracking-wider">Casa Consuelo Host</p>
+      <p id="toastMessage" class="text-sm text-cream/95 mt-0.5 leading-snug"></p>
+    </div>
+    <button onclick="hideToast()" class="text-cream/70 hover:text-white text-lg leading-none">&times;</button>
+  </div>
+
+  <!-- Twinkling Fairy Lights Top Border -->
+  <div class="sticky top-0 z-40 bg-evergreenDark/95 backdrop-blur-md border-b-2 border-antiqueGold shadow-lg">
+    <div id="fairyLightsRow" class="flex justify-around items-center py-1.5 px-2 overflow-hidden bg-evergreen"></div>
+
+    <!-- Sticky Control & Navigation Bar -->
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2 text-cream">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-cranberry text-goldBright font-serifDisplay font-bold text-lg border border-antiqueGold">17</span>
+        <div>
+          <p class="font-serifDisplay font-bold text-sm sm:text-base leading-none text-goldBright">CASA CONSUELO</p>
+          <p class="text-[11px] tracking-widest uppercase text-cream/80">Dec 11, 2026 • Season 17</p>
+        </div>
+      </div>
+
+      <!-- Quick Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-4 text-xs font-semibold uppercase tracking-wider">
+        <a href="#posters" class="hover:text-goldBright transition">Posters</a>
+        <a href="#audio-studio" class="hover:text-goldBright transition">Songs & Playlist</a>
+        <a href="#games-arcade" class="hover:text-goldBright transition text-goldBright">100 Dorm Games</a>
+        <a href="#superlatives" class="hover:text-goldBright transition">Superlatives</a>
+        <a href="#beverages-program" class="hover:text-goldBright transition">Menu & Program</a>
+      </nav>
+
+      <!-- Action Buttons: Fireworks, Lusis Sparkler, Music, Source Code -->
+      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <button onclick="toggleSidebar20Games()" class="px-3 py-1.5 rounded-xl bg-goldBright hover:bg-antiqueGold text-evergreenDark font-black text-xs sm:text-sm shadow transition flex items-center gap-1.5 border border-white/60">
+          <span>🕹️</span> <span>20 Games Sidebar</span>
+        </button>
+        <button onclick="launchGrandFinale()" class="px-3 py-1.5 rounded-xl bg-cranberry hover:bg-cranberryBright text-white font-semibold text-xs sm:text-sm shadow transition flex items-center gap-1.5 border border-goldBright/50">
+          <span>🎆</span> <span>Fireworks Finale</span>
+        </button>
+        <button id="lusisToggleBtn" onclick="toggleLusisSparkler()" class="px-3 py-1.5 rounded-xl bg-evergreen hover:bg-evergreen/80 text-goldBright border border-goldBright/70 font-bold text-xs sm:text-sm shadow transition flex items-center gap-1.5">
+          <span>🪄</span> <span id="lusisToggleLabel">Lusis: ON</span>
+        </button>
+        <button id="quickMusicBtn" onclick="toggleMusicPlay()" class="px-3 py-1.5 rounded-xl bg-antiqueGold text-evergreenDark hover:bg-goldBright font-bold text-xs sm:text-sm shadow transition flex items-center gap-1.5">
+          <span id="quickMusicIcon">🎵</span> <span id="quickMusicLabel">Play Carols</span>
+        </button>
+        <button onclick="openSourceCodeModal()" class="px-3 py-1.5 rounded-xl bg-evergreen hover:bg-evergreen/80 text-cream border border-antiqueGold/60 font-semibold text-xs sm:text-sm transition flex items-center gap-1.5">
+          <span>&lt;/&gt;</span> <span class="hidden sm:inline">Website Code</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION: CASA CONSUELO CHRISTMAS PARTY 2026 -->
+  <header class="relative pt-10 pb-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <!-- Decorative Vintage Star SVGs -->
+    <svg class="hidden md:block absolute top-6 left-6 w-20 h-20 text-antiqueGold opacity-80 animate-pulse" viewBox="0 0 100 100" fill="currentColor">
+      <polygon points="50,2 63,36 98,38 71,60 79,95 50,76 21,95 29,60 2,38 37,36" />
+    </svg>
+    <svg class="hidden md:block absolute top-10 right-8 w-16 h-16 text-cranberry opacity-75" viewBox="0 0 100 100" fill="currentColor">
+      <polygon points="50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35" />
+    </svg>
+
+    <div class="vintage-card rounded-3xl p-6 sm:p-10 md:p-12 text-center relative overflow-hidden">
+      <!-- Top Gold Rule -->
+      <div class="w-3/4 mx-auto h-0.5 bg-gradient-to-r from-transparent via-antiqueGold to-transparent mb-6"></div>
+
+      <p class="text-xs sm:text-sm font-bold tracking-[0.25em] uppercase text-cranberry mb-2">
+        Casa Consuelo Dormitory • Season 17 Celebration
+      </p>
+
+      <h1 class="font-serifDisplay font-black text-4xl sm:text-6xl lg:text-7xl text-evergreen tracking-tight leading-tight">
+        Growing in Goodness
+      </h1>
+
+      <p class="font-serifEditorial italic text-xl sm:text-3xl text-cranberry mt-2">
+        A Year of Growing in Virtue and Loving More Deeply
+      </p>
+
+      <div class="mt-4 inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-evergreen text-cream text-xs sm:text-sm font-medium">
+        <span>🎄 An Invitation to All Dormers</span>
+        <span class="text-antiqueGold">•</span>
+        <span>Click anywhere on screen to launch Fireworks!</span>
+      </div>
+
+      <!-- Key Event Details Grid -->
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto">
+        <div class="bg-cream border border-antiqueGold rounded-2xl p-4 flex flex-col items-center justify-center">
+          <span class="text-2xl mb-1">📅</span>
+          <span class="text-xs uppercase tracking-widest text-cranberry font-bold">Date</span>
+          <p class="font-serifDisplay font-bold text-lg text-evergreen">Friday, December 11, 2026</p>
+        </div>
+        <div class="bg-cream border border-antiqueGold rounded-2xl p-4 flex flex-col items-center justify-center">
+          <span class="text-2xl mb-1">🕓</span>
+          <span class="text-xs uppercase tracking-widest text-cranberry font-bold">Time</span>
+          <p class="font-serifDisplay font-bold text-lg text-evergreen">4:00 PM Until Late</p>
+        </div>
+        <div class="bg-cream border border-antiqueGold rounded-2xl p-4 flex flex-col items-center justify-center">
+          <span class="text-2xl mb-1">🏠</span>
+          <span class="text-xs uppercase tracking-widest text-cranberry font-bold">Venue</span>
+          <p class="font-serifDisplay font-bold text-lg text-evergreen">Casa Consuelo Dormitory</p>
+        </div>
+      </div>
+
+      <!-- Party Highlights Pills -->
+      <div class="mt-8">
+        <p class="text-xs font-bold uppercase tracking-widest text-evergreen/75 mb-3">★ Evening Highlights ★</p>
+        <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
+          <span class="px-4 py-2 rounded-full bg-creamDark border border-antiqueGold text-evergreen font-semibold text-xs sm:text-sm">🍽️ Festive Food</span>
+          <span class="px-4 py-2 rounded-full bg-creamDark border border-antiqueGold text-evergreen font-semibold text-xs sm:text-sm">🎲 Party Games</span>
+          <span class="px-4 py-2 rounded-full bg-creamDark border border-antiqueGold text-evergreen font-semibold text-xs sm:text-sm">🎶 Live Music & Carols</span>
+          <span class="px-4 py-2 rounded-full bg-creamDark border border-antiqueGold text-evergreen font-semibold text-xs sm:text-sm">🚪 North Pole Express Door Decorating Competition</span>
+          <span class="px-4 py-2 rounded-full bg-cranberry text-cream border border-antiqueGold font-semibold text-xs sm:text-sm">🏆 Season 17 Superlatives & Awarding</span>
+        </div>
+      </div>
+
+      <!-- Interactive Host Welcome & Fireworks Controls -->
+      <div class="mt-8 pt-6 border-t border-antiqueGold/60 flex flex-wrap items-center justify-center gap-3">
+        <button onclick="aiAnnounceWelcome()" class="px-5 py-3 rounded-2xl bg-evergreen hover:bg-evergreenDark text-cream font-bold text-sm shadow-lg transition flex items-center gap-2 border border-antiqueGold">
+          <span>🎙️</span> <span>AI Voice Welcome Announcement</span>
+        </button>
+        <button id="autoFireworksBtn" onclick="toggleAutoFireworks()" class="px-5 py-3 rounded-2xl bg-cream hover:bg-creamDark text-evergreen font-bold text-sm border-2 border-evergreen transition flex items-center gap-2">
+          <span>✨</span> <span id="autoFireworksText">Auto Fireworks: ON</span>
+        </button>
+        <button id="snowToggleBtn" onclick="toggleSnow()" class="px-5 py-3 rounded-2xl bg-cream hover:bg-creamDark text-evergreen font-bold text-sm border-2 border-antiqueGold transition flex items-center gap-2">
+          <span>❄️</span> <span id="snowToggleText">Snowfall: ON</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- INTERACTIVE HOLIDAY MUSIC PLAYER, AI VOICE STUDIO & SOUND EFFECTS -->
+  <section id="audio-studio" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
+    <div class="bg-evergreenDark text-cream rounded-3xl p-6 sm:p-8 border-2 border-antiqueGold shadow-2xl">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-antiqueGold/30 pb-5">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-goldBright">Built-In Web Audio & Speech Studio</span>
+          <h2 class="font-serifDisplay font-bold text-2xl sm:text-3xl text-white mt-1">
+            🎶 Christmas & New Year Jukebox + AI Party Host
+          </h2>
+          <p class="text-xs sm:text-sm text-cream/80 mt-1">
+            100% built-in synthesizer & AI Voice—works offline with zero external audio links!
+          </p>
+        </div>
+        <div class="flex items-center gap-3 bg-evergreen/80 px-4 py-2.5 rounded-2xl border border-antiqueGold/40">
+          <span class="text-xs font-semibold uppercase tracking-wider text-goldBright">Volume</span>
+          <input id="masterVolume" type="range" min="0" max="1" step="0.05" value="0.45" class="w-28 accent-goldBright cursor-pointer" />
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-6">
+        <!-- Left: Holiday & New Year Song Synthesizer -->
+        <div class="lg:col-span-6 bg-evergreen/70 rounded-2xl p-5 border border-antiqueGold/40">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-serifDisplay font-bold text-xl text-goldBright">🎄 Holiday & New Year Songs</h3>
+            <span id="nowPlayingBadge" class="text-xs px-2.5 py-1 rounded-full bg-cranberry text-white font-semibold">Ready to Play</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-4">
+            <button onclick="selectAndPlaySong(0)" id="songBtn-0" class="song-btn text-left p-3 rounded-xl bg-evergreenDark/90 hover:bg-cranberry/80 border border-antiqueGold/40 transition flex items-center justify-between">
+              <div>
+                <p class="font-bold text-sm text-white">🔔 Jingle Bells</p>
+                <p class="text-[11px] text-cream/70">Classic Christmas Cheer</p>
+              </div>
+              <span class="text-goldBright text-sm">▶</span>
+            </button>
+            <button onclick="selectAndPlaySong(1)" id="songBtn-1" class="song-btn text-left p-3 rounded-xl bg-evergreenDark/90 hover:bg-cranberry/80 border border-antiqueGold/40 transition flex items-center justify-between">
+              <div>
+                <p class="font-bold text-sm text-white">🎄 We Wish You a Merry Christmas</p>
+                <p class="text-[11px] text-cream/70">Festive Finale Carol</p>
+              </div>
+              <span class="text-goldBright text-sm">▶</span>
+            </button>
+            <button onclick="selectAndPlaySong(2)" id="songBtn-2" class="song-btn text-left p-3 rounded-xl bg-evergreenDark/90 hover:bg-cranberry/80 border border-antiqueGold/40 transition flex items-center justify-between">
+              <div>
+                <p class="font-bold text-sm text-white">🎆 Auld Lang Syne</p>
+                <p class="text-[11px] text-cream/70">New Year 2027 Anthem</p>
+              </div>
+              <span class="text-goldBright text-sm">▶</span>
+            </button>
+            <button onclick="selectAndPlaySong(3)" id="songBtn-3" class="song-btn text-left p-3 rounded-xl bg-evergreenDark/90 hover:bg-cranberry/80 border border-antiqueGold/40 transition flex items-center justify-between">
+              <div>
+                <p class="font-bold text-sm text-white">🎶 Deck the Halls</p>
+                <p class="text-[11px] text-cream/70">Fa-La-La-La-La Celebration</p>
+              </div>
+              <span class="text-goldBright text-sm">▶</span>
+            </button>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="toggleMusicPlay()" class="flex-1 py-2.5 px-4 rounded-xl bg-goldBright hover:bg-antiqueGold text-evergreenDark font-bold text-sm transition">
+              ⏯ Play / Pause Song
+            </button>
+            <button onclick="stopMusic()" class="py-2.5 px-4 rounded-xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-sm transition">
+              ⏹ Stop
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Party Sound Effects & AI Voice Announcer -->
+        <div class="lg:col-span-6 bg-evergreen/70 rounded-2xl p-5 border border-antiqueGold/40 flex flex-col justify-between">
+          <div>
+            <h3 class="font-serifDisplay font-bold text-xl text-goldBright mb-3">🔊 Party Sound Effects & AI Voice Host</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-4">
+              <button onclick="playSFX('drumroll')" class="p-2.5 rounded-xl bg-evergreenDark hover:bg-antiqueGold hover:text-evergreenDark border border-antiqueGold/40 text-xs font-bold transition">
+                🥁 Drumroll
+              </button>
+              <button onclick="playSFX('fanfare')" class="p-2.5 rounded-xl bg-evergreenDark hover:bg-antiqueGold hover:text-evergreenDark border border-antiqueGold/40 text-xs font-bold transition">
+                🎺 Winner Fanfare
+              </button>
+              <button onclick="playSFX('sleigh')" class="p-2.5 rounded-xl bg-evergreenDark hover:bg-antiqueGold hover:text-evergreenDark border border-antiqueGold/40 text-xs font-bold transition">
+                🛷 Sleigh Bells
+              </button>
+              <button onclick="playSFX('applause')" class="p-2.5 rounded-xl bg-evergreenDark hover:bg-antiqueGold hover:text-evergreenDark border border-antiqueGold/40 text-xs font-bold transition">
+                👏 Crowd Cheer
+              </button>
+              <button onclick="playSFX('boom'); launchFireworkBurst(window.innerWidth*0.5, window.innerHeight*0.3)" class="p-2.5 rounded-xl bg-evergreenDark hover:bg-antiqueGold hover:text-evergreenDark border border-antiqueGold/40 text-xs font-bold transition">
+                💥 Firework Boom
+              </button>
+              <button onclick="stopSpeech()" class="p-2.5 rounded-xl bg-cranberry hover:bg-cranberryBright text-white text-xs font-bold transition">
+                🔇 Mute AI Voice
+              </button>
+            </div>
+          </div>
+
+          <!-- Custom AI Voice Line Box -->
+          <div class="bg-evergreenDark/90 p-3 rounded-xl border border-antiqueGold/30">
+            <label for="customVoiceText" class="block text-[11px] uppercase tracking-wider text-goldBright font-bold mb-1">
+              AI Host Custom Announcement (Text-to-Speech)
+            </label>
+            <div class="flex gap-2">
+              <input id="customVoiceText" type="text" value="Merry Christmas and Happy New Year Casa Consuelo Season 17! Let's celebrate Growing in Goodness!" class="flex-1 px-3 py-2 rounded-lg bg-cream text-evergreenDark text-xs font-medium focus:outline-none" />
+              <button onclick="speakCustomInput()" class="px-4 py-2 rounded-lg bg-goldBright hover:bg-antiqueGold text-evergreenDark font-bold text-xs whitespace-nowrap">
+                🗣️ Speak
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPLETE CHRISTMAS & NEW YEAR PARTY SONG LINEUP / PLAYLIST -->
+      <div class="mt-8 pt-6 border-t border-antiqueGold/30">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-goldBright">Official December 11, 2026 Setlist</span>
+            <h3 class="font-serifDisplay font-bold text-2xl text-white">🎼 Complete Christmas &amp; New Year Party Song List (30 Tracks)</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <input id="songSearchInput" type="text" oninput="renderPartyPlaylist()" placeholder="Search song title or artist..." class="px-3.5 py-2 rounded-xl bg-cream text-evergreenDark text-xs font-medium focus:outline-none" />
+            <select id="songCategoryFilter" onchange="renderPartyPlaylist()" class="px-3.5 py-2 rounded-xl bg-evergreen text-goldBright border border-antiqueGold/50 text-xs font-bold focus:outline-none">
+              <option value="ALL">All 30 Party Songs</option>
+              <option value="OPM Christmas">🇵🇭 OPM Christmas Classics</option>
+              <option value="International Carols">🎄 International Carols</option>
+              <option value="Awarding & Party">🏆 Awarding &amp; Dance Hits</option>
+              <option value="New Year 2027">🎆 New Year 2027 Anthems</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto max-h-80 rounded-2xl border border-antiqueGold/40 bg-evergreen/90">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead class="sticky top-0 bg-evergreenDark text-goldBright uppercase text-[11px] tracking-wider z-10">
+              <tr>
+                <th class="py-3 px-4">#</th>
+                <th class="py-3 px-4">Song Title</th>
+                <th class="py-3 px-4">Artist / Style</th>
+                <th class="py-3 px-4">Party Segment</th>
+                <th class="py-3 px-4 text-right">Play / Announce</th>
+              </tr>
+            </thead>
+            <tbody id="partyPlaylistBody" class="divide-y divide-antiqueGold/20 text-cream/95">
+              <!-- Populated dynamically via JavaScript -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 100 ORIGINAL CASA CONSUELO DORM CHRISTMAS PARTY GAMES (PAY-FIRST + PDF RECEIPT) -->
+  <section id="games-arcade" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    <div class="vintage-card rounded-3xl p-6 sm:p-10">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b-2 border-antiqueGold/50 pb-6">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.25em] text-cranberry">
+            Season 17 Official Game Booths • Pay-First Pass System
+          </p>
+          <h2 class="font-serifDisplay font-black text-3xl sm:text-5xl text-evergreen mt-1">
+            🎮 100 Original Casa Consuelo Christmas Games
+          </h2>
+          <p class="font-serifEditorial italic text-lg sm:text-xl text-evergreen/85 mt-1">
+            All 100 original dorm-themed games • Pay-First Game Ticket with embedded Transaction Fees &amp; Official PDF Receipt
+          </p>
+        </div>
+
+        <!-- Unlocked Passes Counter & VIP Bundle -->
+        <div class="bg-evergreenDark text-cream p-4 rounded-2xl border-2 border-antiqueGold flex flex-col sm:flex-row items-start sm:items-center gap-4 shrink-0">
+          <div>
+            <p class="text-[11px] uppercase tracking-widest text-goldBright font-bold">Your Game Pass Wallet</p>
+            <p class="font-serifDisplay font-bold text-xl text-white">
+              <span id="unlockedGamesCount">0</span> / 100 Games Unlocked
+            </p>
+            <p class="text-[11px] text-cream/75">Every ticket includes an Official PDF Receipt</p>
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <button onclick="openGamePaymentModal('VIP_ALL_100')" class="px-4 py-2 rounded-xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-xs shadow border border-goldBright transition">
+              👑 Unlock All 100 Games (₱250 + Fee)
+            </button>
+            <button id="viewLastReceiptBtn" onclick="openLastReceiptModal()" class="hidden px-4 py-1.5 rounded-xl bg-goldBright hover:bg-antiqueGold text-evergreenDark font-bold text-xs transition">
+              🧾 View / Download Last PDF Receipt
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search & Filter for the 100 Games -->
+      <div class="mt-6 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 bg-cream p-4 rounded-2xl border border-antiqueGold">
+        <div class="flex-1 relative">
+          <span class="absolute inset-y-0 left-3.5 flex items-center text-evergreen/60">🎯</span>
+          <input id="gameSearchInput" type="text" oninput="renderGamesGrid()" placeholder="Search any of the 100 games (e.g., Gin Galaxy, North Pole, Dormer, Choir, Blue Tag)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-antiqueGold text-sm text-evergreen focus:outline-none focus:ring-2 focus:ring-cranberry" />
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <select id="gameCategoryFilter" onchange="renderGamesGrid()" class="px-4 py-2.5 rounded-xl bg-white border border-antiqueGold text-sm font-semibold text-evergreen focus:outline-none focus:ring-2 focus:ring-cranberry">
+            <option value="ALL">All 100 Casa Consuelo Games</option>
+            <option value="North Pole Door Wars">🚪 North Pole Door Wars (1–17)</option>
+            <option value="Holiday Spirit & Feast">🍹 Holiday Spirit &amp; Feast (18–34)</option>
+            <option value="Voices of Consuelo">🎤 Voices of Consuelo Music (35–51)</option>
+            <option value="Season 17 Superlatives">🏆 Season 17 Superlatives (52–68)</option>
+            <option value="Dorm Hallway & Court">🏀 Dorm Hallway &amp; Court (69–85)</option>
+            <option value="Midnight Countdown">🎆 Midnight Countdown 2027 (86–100)</option>
+          </select>
+          <select id="gameStatusFilter" onchange="renderGamesGrid()" class="px-3.5 py-2.5 rounded-xl bg-white border border-antiqueGold text-sm font-semibold text-evergreen focus:outline-none">
+            <option value="ALL">All Status</option>
+            <option value="UNLOCKED">✅ Paid &amp; Unlocked</option>
+            <option value="LOCKED">🔒 Requires Payment</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- 100 Games Grid -->
+      <div id="gamesGridContainer" class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 max-h-[680px] overflow-y-auto pr-1">
+        <!-- Populated dynamically with all 100 original Casa Consuelo games -->
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENT POSTERS & COMMUNITY EVENTS SHOWCASE (FROM UPLOADED IMAGES) -->
+  <section id="posters" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    <div class="text-center mb-8">
+      <p class="text-xs font-bold uppercase tracking-[0.25em] text-cranberry">Season 17 Official Event Posters & Bulletin</p>
+      <h2 class="font-serifDisplay font-bold text-3xl sm:text-4xl text-evergreen mt-1">Casa Consuelo Christmas Week Lineup</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Poster Card 1: Registration & Fees -->
+      <div class="vintage-card rounded-3xl p-6 flex flex-col justify-between relative overflow-hidden">
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-3 py-1 rounded-full bg-evergreen text-cream text-xs font-bold">Main Event Registration</span>
+            <button onclick="openPosterLightbox('Registration & Fees', 'Regular Registration Fee: ₱500 • Early Bird Promo: ₱450 (Dec. 6–7, 2026 until 9:00 PM). Online form forms.gle/fz1Sq5qZJwFRZanj7 is now closed—please coordinate directly with Season 17 Organizers at Casa Consuelo Dormitory!')" class="text-xs font-bold text-cranberry hover:underline">🔍 View Poster Card</button>
+          </div>
+          <h3 class="font-serifDisplay font-bold text-2xl text-evergreen">Party Registration</h3>
+          <p class="font-serifEditorial italic text-base text-cranberry mt-1">Save your spot and celebrate with us!</p>
+
+          <div class="mt-4 space-y-2.5 bg-cream p-4 rounded-2xl border border-antiqueGold">
+            <div class="flex justify-between items-center border-b border-antiqueGold/40 pb-2">
+              <span class="text-sm font-semibold text-evergreen">Regular Registration Fee</span>
+              <span class="font-serifDisplay font-bold text-xl text-evergreen">₱500</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <div>
+                <span class="text-sm font-bold text-cranberry">Early Bird Promo</span>
+                <p class="text-[11px] text-evergreen/75">Dec. 6–7, 2026 until 9:00 PM</p>
+              </div>
+              <span class="font-serifDisplay font-bold text-xl text-cranberry">₱450</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-5 pt-4 border-t border-antiqueGold/50">
+          <div class="p-3 rounded-xl bg-cranberry/10 border border-cranberry/30 text-xs text-cranberry">
+            <p class="font-bold">⚠️ Online Form Status: Closed</p>
+            <p class="mt-0.5 text-evergreen/80">
+              Google Form (<code class="font-mono text-[11px]">forms.gle/fz1Sq5qZJwFRZanj7</code>) is no longer accepting online responses. Please coordinate with Season 17 Organizers at the dorm!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Poster Card 2: Voices of Consuelo -->
+      <div class="vintage-card rounded-3xl p-6 flex flex-col justify-between relative overflow-hidden">
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-3 py-1 rounded-full bg-cranberry text-cream text-xs font-bold">Fundraising Initiative</span>
+            <button onclick="openPosterLightbox('Voices of Consuelo — A Christmas Serenade for a Cause', 'A Season 17 Christmas Fundraising Initiative! Practice: December 7, 2026 at 10:00 PM. Serenade Dates: December 8–9, 2026 from 3:00 PM – 6:00 PM at Casa Consuelo.')" class="text-xs font-bold text-cranberry hover:underline">🔍 View Poster Card</button>
+          </div>
+          <h3 class="font-serifDisplay font-bold text-2xl text-evergreen">Voices of Consuelo</h3>
+          <p class="font-serifEditorial italic text-lg text-cranberry mt-0.5">A Christmas Serenade for a Cause</p>
+
+          <p class="text-sm text-evergreen/85 mt-3 leading-relaxed">
+            A Season 17 Christmas Fundraising Initiative spreading holiday warmth through live choral serenades across the community.
+          </p>
+        </div>
+
+        <div class="mt-5 bg-cream p-4 rounded-2xl border border-antiqueGold space-y-2 text-xs sm:text-sm">
+          <div class="flex items-center gap-2">
+            <span>🎤</span>
+            <span><strong>Practice:</strong> Dec 7, 2026 • 10:00 PM</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span>🌟</span>
+            <span><strong>Serenade Dates:</strong> Dec 8–9, 2026</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span>⏰</span>
+            <span><strong>Time:</strong> 3:00 PM – 6:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Poster Card 3: Retro Yearbook Photoshoot -->
+      <div class="vintage-card rounded-3xl p-6 flex flex-col justify-between relative overflow-hidden">
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-3 py-1 rounded-full bg-antiqueGold text-evergreenDark text-xs font-bold">The Consuelo Collective</span>
+            <button onclick="openPosterLightbox('Season 17 Retro Yearbook Photoshoot', 'Theme: CLASSBOOK — RETRO YEARBOOK. Dates: December 7–9, 2026 (Monday to Wednesday), 3:00 PM – 5:00 PM daily at Casa Consuelo Basketball Court. Celebrating the characters of our community!')" class="text-xs font-bold text-cranberry hover:underline">🔍 View Poster Card</button>
+          </div>
+          <h3 class="font-serifDisplay font-bold text-2xl text-evergreen">Season 17 Photoshoot</h3>
+          <p class="font-serifEditorial italic text-lg text-cranberry mt-0.5">2026 Class Superlatives & Organizers</p>
+
+          <div class="mt-3 inline-block px-3 py-1 rounded-lg bg-evergreen text-goldBright text-xs font-bold tracking-wider uppercase">
+            Theme: Classbook — Retro Yearbook
+          </div>
+          <p class="text-sm text-evergreen/85 mt-3 leading-relaxed">
+            Celebrating the characters of our community! Strike your best retro yearbook pose for the official Season 17 superlatives showcase.
+          </p>
+        </div>
+
+        <div class="mt-5 bg-cream p-4 rounded-2xl border border-antiqueGold space-y-2 text-xs sm:text-sm">
+          <div class="flex items-center gap-2">
+            <span>📅</span>
+            <span><strong>Dates:</strong> Dec 7–9, 2026 (Mon–Wed)</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span>🕒</span>
+            <span><strong>Time:</strong> 3:00 PM – 5:00 PM Daily</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span>🏀</span>
+            <span><strong>Venue:</strong> Casa Consuelo Basketball Court</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEASON 17 CLASS SUPERLATIVES INTERACTIVE TABLE & LIVE AWARDING -->
+  <section id="superlatives" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    <div class="vintage-card rounded-3xl p-6 sm:p-10">
+      <div class="text-center max-w-3xl mx-auto">
+        <p class="text-xs font-bold uppercase tracking-[0.25em] text-cranberry">
+          Casa Consuelo / Christmas Party 2026 • Season 17
+        </p>
+        <h2 class="font-serifDisplay font-bold text-3xl sm:text-5xl text-evergreen mt-1">
+          The Final Nominees Table
+        </h2>
+        <p class="font-serifEditorial italic text-lg sm:text-xl text-evergreen/80 mt-1">
+          Celebrating the characters of our community — All 12 Categories & Finalists
+        </p>
+      </div>
+
+      <!-- Winner Reveal Spotlight Dialog Box (Populated when Pick Winner is clicked; dissolves in 2s fireworks glow on click!) -->
+      <div id="winnerSpotlight" onclick="dismissDialogWithFireworks('winnerSpotlight')" class="dialog-firework-transition cursor-pointer hidden mt-6 p-6 rounded-2xl bg-gradient-to-r from-evergreenDark via-evergreen to-evergreenDark text-cream border-2 border-goldBright winner-glow text-center">
+        <p class="text-xs uppercase tracking-[0.3em] text-goldBright font-bold">🏆 Season 17 Award Winner 🏆</p>
+        <h3 id="winnerCategoryDisplay" class="font-serifDisplay text-xl sm:text-2xl text-cream/90 mt-1"></h3>
+        <p id="winnerNameDisplay" class="font-serifDisplay font-black text-3xl sm:text-5xl text-goldBright mt-2"></p>
+        <div class="mt-4 flex justify-center gap-3">
+          <button type="button" onclick="event.stopPropagation(); launchGrandFinale(); playSFX('applause')" class="px-4 py-2 rounded-xl bg-cranberry hover:bg-cranberryBright text-white text-xs font-bold">
+            🎆 Celebrate with Fireworks!
+          </button>
+          <button type="button" onclick="event.stopPropagation(); dismissDialogWithFireworks('winnerSpotlight')" class="px-4 py-2 rounded-xl bg-cream/15 hover:bg-cream/25 text-cream text-xs font-semibold">
+            Close Spotlight (2s Glow)
+          </button>
+        </div>
+      </div>
+
+      <!-- Search & Category Filter Controls -->
+      <div class="mt-8 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 bg-cream p-4 rounded-2xl border border-antiqueGold">
+        <div class="flex-1">
+          <label for="nomineeSearch" class="sr-only">Search Nominee or Category</label>
+          <div class="relative">
+            <span class="absolute inset-y-0 left-3.5 flex items-center text-evergreen/60">🔍</span>
+            <input id="nomineeSearch" type="text" oninput="renderSuperlativesTable()" placeholder="Search nominee name (e.g., Cholo, Mikhaella, Clyde, David, Pearl)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-antiqueGold text-sm text-evergreen focus:outline-none focus:ring-2 focus:ring-cranberry" />
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="categoryFilter" onchange="renderSuperlativesTable()" class="px-4 py-2.5 rounded-xl bg-white border border-antiqueGold text-sm font-semibold text-evergreen focus:outline-none focus:ring-2 focus:ring-cranberry">
+            <option value="ALL">All 12 Superlative Categories</option>
+          </select>
+          <button onclick="resetVotes()" class="px-3.5 py-2.5 rounded-xl bg-creamDark hover:bg-antiqueGold/40 text-evergreen text-xs font-bold border border-antiqueGold transition">
+            Reset Cheers
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Superlatives Data Table -->
+      <div class="mt-6 overflow-x-auto rounded-2xl border-2 border-evergreen/20 shadow-inner bg-white">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-evergreen text-cream text-xs uppercase tracking-wider">
+              <th class="py-4 px-4 font-bold">#</th>
+              <th class="py-4 px-4 font-bold">Superlative Category</th>
+              <th class="py-4 px-4 font-bold">Final Nominees (Alphabetical Order)</th>
+              <th class="py-4 px-4 font-bold text-center">Live Host & Awarding Actions</th>
+            </tr>
+          </thead>
+          <tbody id="superlativesTableBody" class="divide-y divide-antiqueGold/40 text-sm">
+            <!-- Dynamically populated via JavaScript -->
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-evergreen/70 mt-3 text-right italic">
+        Tip: Click any nominee badge to give them a live cheer ❤️, or click "Pick Winner" during the awarding program for a drumroll, AI voice announcement, and fireworks!
+      </p>
+    </div>
+  </section>
+
+  <!-- THAT HOLIDAY SPIRIT: BEVERAGES MENU & PARTY PROGRAM TABLES -->
+  <section id="beverages-program" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+      <!-- Left 6 Cols: That Holiday Spirit Beverages Menu Table -->
+      <div class="lg:col-span-6 vintage-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between border-b-2 border-cranberry/30 pb-4">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-widest text-cranberry">Casa Consuelo Christmas Party 2026</p>
+              <h2 class="font-serifDisplay font-black text-3xl text-cranberry mt-0.5">That Holiday Spirit</h2>
+              <p class="font-serifEditorial italic text-lg text-evergreen">Beverages Menu</p>
+            </div>
+            <!-- Retro Cocktail SVG Illustration -->
+            <svg class="w-16 h-16 text-cranberry shrink-0" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M14 16h36L32 38 14 16z" fill="#E9C46A" fill-opacity="0.35"/>
+              <path d="M32 38v16M22 54h20" stroke-linecap="round"/>
+              <circle cx="44" cy="14" r="6" stroke="#D4A373" fill="#E9C46A" fill-opacity="0.5"/>
+              <path d="M26 22l14-12" stroke="#1B4332" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <!-- Beverages Table -->
+          <div class="mt-5 overflow-hidden rounded-2xl border border-antiqueGold bg-white">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr class="bg-cranberry text-cream text-xs uppercase tracking-wider">
+                  <th class="py-3 px-4">Type</th>
+                  <th class="py-3 px-4">Drink Name</th>
+                  <th class="py-3 px-4 text-right">Requirement</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-antiqueGold/40">
+                <tr class="hover:bg-cream/60">
+                  <td class="py-3 px-4 font-bold text-cranberry">🍸 Alcoholic</td>
+                  <td class="py-3 px-4 font-serifDisplay font-bold text-base text-evergreen">1. Gin Galaxy</td>
+                  <td class="py-3 px-4 text-right"><span class="px-2.5 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold">18+ Blue Tag</span></td>
+                </tr>
+                <tr class="hover:bg-cream/60">
+                  <td class="py-3 px-4 font-bold text-cranberry">🍹 Alcoholic</td>
+                  <td class="py-3 px-4 font-serifDisplay font-bold text-base text-evergreen">2. Tequila Sunrise</td>
+                  <td class="py-3 px-4 text-right"><span class="px-2.5 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold">18+ Blue Tag</span></td>
+                </tr>
+                <tr class="hover:bg-cream/60">
+                  <td class="py-3 px-4 font-bold text-cranberry">🧟 Alcoholic</td>
+                  <td class="py-3 px-4 font-serifDisplay font-bold text-base text-evergreen">3. Tia Marie Zombie</td>
+                  <td class="py-3 px-4 text-right"><span class="px-2.5 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold">18+ Blue Tag</span></td>
+                </tr>
+                <tr class="bg-cream/40 hover:bg-cream/80">
+                  <td class="py-3 px-4 font-bold text-evergreen">🍋 Non-Alcoholic</td>
+                  <td class="py-3 px-4 font-serifDisplay font-bold text-base text-evergreen">1. Lemon Iced Tea</td>
+                  <td class="py-3 px-4 text-right"><span class="px-2.5 py-1 rounded-full bg-emerald-100 text-evergreen text-xs font-bold">All Dormers</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Blue Tag Policy Notice -->
+        <div class="mt-5 p-4 rounded-2xl bg-cranberry/10 border border-cranberry/40 text-center">
+          <p class="font-serifEditorial italic font-bold text-cranberry text-base">
+            “18+ dormies only, a blue tag will be given. Only people wearing the blue tag will be served by the bartenders. Drink responsibly.”
+          </p>
+        </div>
+      </div>
+
+      <!-- Right 6 Cols: Party Program & Schedule Table -->
+      <div class="lg:col-span-6 vintage-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between border-b-2 border-evergreen/20 pb-4">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-widest text-evergreen/70">Friday, December 11, 2026</p>
+              <h2 class="font-serifDisplay font-black text-3xl text-evergreen mt-0.5">Evening Program Flow</h2>
+              <p class="font-serifEditorial italic text-lg text-cranberry">Casa Consuelo Dormitory • 4:00 PM Until Late</p>
+            </div>
+            <span class="text-4xl">🎄</span>
+          </div>
+
+          <div class="mt-5 overflow-hidden rounded-2xl border border-antiqueGold bg-white">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr class="bg-evergreen text-cream text-xs uppercase tracking-wider">
+                  <th class="py-3 px-4">Time</th>
+                  <th class="py-3 px-4">Segment</th>
+                  <th class="py-3 px-4">Details</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-antiqueGold/40">
+                <tr class="hover:bg-cream/60">
+                  <td class="py-3 px-4 font-bold text-cranberry whitespace-nowrap">4:00 PM</td>
+                  <td class="py-3 px-4 font-bold text-evergreen">Doors Open & Blue Tag Check</td>
+                  <td class="py-3 px-4 text-evergreen/80">Registration check-in & North Pole Express Door Judging</td>
+                </tr>
+                <tr class="hover:bg-cream/60">
+                  <td class="py-3 px-4 font-bold text-cranberry whitespace-nowrap">5:30 PM</td>
+                  <td class="py-3 px-4 font-bold text-evergreen">Opening & Voices of Consuelo</td>
+                  <td class="py-3 px-4 text-evergreen/80">Welcome remarks & Christmas serenade showcase</td>
+                </tr>
+                <tr class="hover:bg-cream/60">
+                  <td class="py-3 px-4 font-bold text-cranberry whitespace-nowrap">6:30 PM</td>
+                  <td class="py-3 px-4 font-bold text-evergreen">Community Dinner & Beverages</td>
+                  <td class="py-3 px-4 text-evergreen/80">Festive feast & That Holiday Spirit bar opens</td>
+                </tr>
+                <tr class="hover:bg-cream/60">
+                  <td class="py-3 px-4 font-bold text-cranberry whitespace-nowrap">8:00 PM</td>
+                  <td class="py-3 px-4 font-bold text-evergreen">Games & Superlatives Awarding</td>
+                  <td class="py-3 px-4 text-evergreen/80">Season 17 Class Superlatives & Door Decorating winners</td>
+                </tr>
+                <tr class="hover:bg-cream/60">
+                  <td class="py-3 px-4 font-bold text-cranberry whitespace-nowrap">9:30 PM+</td>
+                  <td class="py-3 px-4 font-bold text-evergreen">Music, Fireworks & Fellowship</td>
+                  <td class="py-3 px-4 text-evergreen/80">Holiday & New Year sing-along until late!</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="mt-5 flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-antiqueGold/50">
+          <span class="text-xs font-semibold text-evergreen/80">Want to put this page on your own site?</span>
+          <button onclick="openSourceCodeModal()" class="px-4 py-2 rounded-xl bg-evergreen hover:bg-evergreenDark text-goldBright font-bold text-xs shadow transition">
+            📋 View & Copy Full HTML Code
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- POSTER DETAIL LIGHTBOX MODAL (Closes with 2s Fireworks Glow Fade!) -->
+  <div id="posterLightboxModal" onclick="if(event.target===this) dismissDialogWithFireworks('posterLightboxModal')" class="dialog-firework-transition fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div onclick="dismissDialogWithFireworks('posterLightboxModal')" class="dialog-firework-transition cursor-pointer bg-cream border-4 border-antiqueGold rounded-3xl max-w-lg w-full p-6 sm:p-8 text-center shadow-2xl">
+      <p class="text-xs font-bold uppercase tracking-[0.25em] text-cranberry">Casa Consuelo Season 17 Bulletin</p>
+      <h3 id="posterLightboxTitle" class="font-serifDisplay font-bold text-2xl sm:text-3xl text-evergreen mt-1"></h3>
+      <p id="posterLightboxBody" class="text-sm sm:text-base text-evergreen/90 mt-4 leading-relaxed bg-white p-4 rounded-2xl border border-antiqueGold"></p>
+      <button type="button" onclick="event.stopPropagation(); dismissDialogWithFireworks('posterLightboxModal')" class="mt-5 px-5 py-2.5 rounded-xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-sm shadow">
+        ✨ Close with Fireworks
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL: VIEW & COPY FULL WEBSITE SOURCE CODE (Closes with 2s Fireworks Glow Fade!) -->
+  <div id="sourceCodeModal" onclick="if(event.target===this) dismissDialogWithFireworks('sourceCodeModal')" class="dialog-firework-transition fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-cream border-2 border-antiqueGold rounded-3xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="bg-evergreen text-cream px-6 py-4 flex items-center justify-between">
+        <div>
+          <h3 class="font-serifDisplay font-bold text-xl text-goldBright">📋 Copy Complete Website HTML Code</h3>
+          <p class="text-xs text-cream/80">Save this single code as <code>index.html</code> and upload it to your website!</p>
+        </div>
+        <button type="button" onclick="dismissDialogWithFireworks('sourceCodeModal')" class="text-cream hover:text-goldBright text-2xl font-bold leading-none">&times;</button>
+      </div>
+      <div class="p-4 flex-1 overflow-hidden flex flex-col">
+        <textarea id="sourceCodeTextarea" readonly class="w-full flex-1 min-h-[300px] p-4 rounded-2xl bg-evergreenDark text-emerald-200 font-mono text-xs border border-antiqueGold focus:outline-none"></textarea>
+      </div>
+      <div class="px-6 py-4 bg-creamDark border-t border-antiqueGold flex flex-wrap items-center justify-between gap-3">
+        <span class="text-xs text-evergreen font-medium">Includes Tailwind CSS, 2s Fireworks Dialog Fade, Lusis Mouse Sparkler, Web Audio Carols &amp; Superlatives Table.</span>
+        <div class="flex gap-2">
+          <button type="button" onclick="copyFullWebsiteCode()" class="px-5 py-2.5 rounded-xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-sm shadow transition">
+            📄 Copy All Code
+          </button>
+          <button type="button" onclick="dismissDialogWithFireworks('sourceCodeModal')" class="px-4 py-2.5 rounded-xl bg-evergreen text-cream font-semibold text-sm">
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: PAY-FIRST GAME PASS CHECKOUT WITH EMBEDDED TRANSACTION FEES -->
+  <div id="gamePaymentModal" onclick="if(event.target===this) dismissDialogWithFireworks('gamePaymentModal')" class="dialog-firework-transition fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="dialog-firework-transition bg-cream border-4 border-antiqueGold rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl relative overflow-hidden">
+      <div class="flex items-start justify-between border-b border-antiqueGold/60 pb-3">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-cranberry">Casa Consuelo Pay-First Game Gate</span>
+          <h3 id="payGameTitle" class="font-serifDisplay font-bold text-2xl text-evergreen mt-0.5">Game Pass Checkout</h3>
+          <p id="payGameSubtitle" class="text-xs text-evergreen/75 mt-0.5"></p>
+        </div>
+        <button type="button" onclick="dismissDialogWithFireworks('gamePaymentModal')" class="text-evergreen/70 hover:text-cranberry text-2xl font-bold leading-none">&times;</button>
+      </div>
+
+      <!-- Dormer Player Details -->
+      <div class="mt-4 space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="payerNameInput" class="block text-xs font-bold text-evergreen mb-1">Dormer Full Name *</label>
+            <input id="payerNameInput" type="text" placeholder="e.g., Cholo Pangilinan" class="w-full px-3 py-2 rounded-xl bg-white border border-antiqueGold text-sm text-evergreen focus:outline-none focus:ring-2 focus:ring-cranberry" />
+          </div>
+          <div>
+            <label for="payerRoomInput" class="block text-xs font-bold text-evergreen mb-1">Room / Wing *</label>
+            <input id="payerRoomInput" type="text" placeholder="e.g., Room 204 / North Wing" class="w-full px-3 py-2 rounded-xl bg-white border border-antiqueGold text-sm text-evergreen focus:outline-none focus:ring-2 focus:ring-cranberry" />
+          </div>
+        </div>
+
+        <div>
+          <label for="paymentMethodSelect" class="block text-xs font-bold text-evergreen mb-1">Payment Method</label>
+          <select id="paymentMethodSelect" onchange="recalculatePaymentBreakdown()" class="w-full px-3 py-2 rounded-xl bg-white border border-antiqueGold text-sm font-semibold text-evergreen focus:outline-none">
+            <option value="GCash Express">💙 GCash Express (Instant QR / Wallet)</option>
+            <option value="Maya Holiday Pay">💚 Maya Holiday Pay</option>
+            <option value="Casa Consuelo Dorm Load">🏠 Casa Consuelo Dormitory Load</option>
+            <option value="Cash at Registration Booth">💵 Cash at Season 17 Registration Booth</option>
+          </select>
+        </div>
+
+        <!-- Embedded Transaction Fee Breakdown Box -->
+        <div class="bg-white rounded-2xl p-4 border-2 border-antiqueGold space-y-2 text-sm">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-cranberry">Embedded Fee &amp; Receipt Breakdown</p>
+          <div class="flex justify-between text-evergreen">
+            <span>Game Entry Ticket Fee</span>
+            <span id="feeBaseDisplay" class="font-semibold">₱0.00</span>
+          </div>
+          <div class="flex justify-between text-evergreen/80 text-xs">
+            <span>Dormitory Event &amp; Prize Pool Fee (Fixed)</span>
+            <span id="feeDormDisplay" class="font-semibold">₱5.00</span>
+          </div>
+          <div class="flex justify-between text-evergreen/80 text-xs">
+            <span>Payment Gateway Transaction Fee (2.5%)</span>
+            <span id="feeGatewayDisplay" class="font-semibold">₱0.00</span>
+          </div>
+          <div class="border-t border-antiqueGold/60 pt-2 flex justify-between items-center font-serifDisplay font-black text-lg text-cranberry">
+            <span>Total Amount Due</span>
+            <span id="feeTotalDisplay">₱0.00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-5 flex flex-wrap items-center justify-end gap-2">
+        <button type="button" onclick="dismissDialogWithFireworks('gamePaymentModal')" class="px-4 py-2.5 rounded-xl bg-creamDark hover:bg-antiqueGold/40 text-evergreen font-semibold text-xs">
+          Cancel
+        </button>
+        <button type="button" onclick="confirmGamePaymentAndGenerateReceipt()" class="px-5 py-2.5 rounded-xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-sm shadow-lg border border-goldBright transition">
+          💳 Pay Now &amp; Generate PDF Receipt
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: OFFICIAL RECEIPT & DOWNLOADABLE PDF COPY -->
+  <div id="receiptPdfModal" onclick="if(event.target===this) dismissDialogWithFireworks('receiptPdfModal')" class="dialog-firework-transition fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="dialog-firework-transition bg-white border-4 border-evergreen rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl max-h-[92vh] overflow-y-auto">
+      <div id="printableReceiptArea" class="bg-cream p-5 rounded-2xl border-2 border-dashed border-antiqueGold text-evergreen">
+        <div class="text-center border-b-2 border-evergreen/20 pb-3">
+          <p class="text-[10px] font-bold uppercase tracking-[0.25em] text-cranberry">Official Payment Receipt • PDF Copy</p>
+          <h3 class="font-serifDisplay font-black text-2xl text-evergreen mt-0.5">CASA CONSUELO DORMITORY</h3>
+          <p class="font-serifEditorial italic text-sm text-cranberry">Christmas Party 2026: Growing in Goodness (Season 17)</p>
+          <p class="text-[11px] text-evergreen/75 mt-0.5">Friday, December 11, 2026 • Official Game Booth Pass</p>
+        </div>
+
+        <div class="mt-4 space-y-1.5 text-xs">
+          <div class="flex justify-between">
+            <span class="text-evergreen/70">Receipt / Transaction No.:</span>
+            <span id="rcptNumber" class="font-mono font-bold text-cranberry">CC-2026-000000</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-evergreen/70">Date &amp; Timestamp:</span>
+            <span id="rcptDate" class="font-semibold">Dec 11, 2026</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-evergreen/70">Dormer Name:</span>
+            <span id="rcptPayer" class="font-bold">Dormer</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-evergreen/70">Room / Wing:</span>
+            <span id="rcptRoom" class="font-semibold">Casa Consuelo</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-evergreen/70">Payment Channel:</span>
+            <span id="rcptMethod" class="font-semibold">GCash</span>
+          </div>
+        </div>
+
+        <div class="mt-4 pt-3 border-t border-antiqueGold space-y-1.5 text-xs">
+          <p class="font-bold uppercase tracking-wider text-evergreen">Purchased Game Pass:</p>
+          <p id="rcptGameTitle" class="font-serifDisplay font-bold text-base text-cranberry"></p>
+          <div class="flex justify-between pt-1">
+            <span>Base Game Ticket</span>
+            <span id="rcptBase" class="font-semibold">₱0.00</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Dormitory Event &amp; Prize Pool Fee</span>
+            <span id="rcptDormFee" class="font-semibold">₱5.00</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Embedded Transaction Fee (2.5%)</span>
+            <span id="rcptTxFee" class="font-semibold">₱0.00</span>
+          </div>
+          <div class="flex justify-between border-t-2 border-evergreen pt-2 font-serifDisplay font-black text-base text-evergreen">
+            <span>TOTAL PAID (PHP)</span>
+            <span id="rcptTotal">₱0.00</span>
+          </div>
+        </div>
+
+        <div class="mt-4 pt-3 border-t border-antiqueGold/60 text-center">
+          <span class="inline-block px-3 py-1 rounded-full bg-evergreen text-goldBright text-[11px] font-bold tracking-wider uppercase">
+            ✅ PAID &amp; VERIFIED — ADMIT ONE DORMER
+          </span>
+          <p class="text-[10px] text-evergreen/70 mt-1.5">
+            Present this PDF receipt at the Casa Consuelo Season 17 Game Booths.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-5 flex flex-wrap items-center justify-between gap-2">
+        <button type="button" onclick="downloadReceiptAsPDF()" class="flex-1 py-2.5 px-4 rounded-xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-xs sm:text-sm shadow transition">
+          📥 Download / Save PDF Receipt
+        </button>
+        <button type="button" onclick="playUnlockedGameFromReceipt()" class="py-2.5 px-4 rounded-xl bg-evergreen hover:bg-evergreenDark text-goldBright font-bold text-xs sm:text-sm transition">
+          🎮 Play Game Now!
+        </button>
+        <button type="button" onclick="dismissDialogWithFireworks('receiptPdfModal')" class="py-2.5 px-3 rounded-xl bg-creamDark text-evergreen font-semibold text-xs">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: PLAYABLE CASA CONSUELO DORM CHRISTMAS MINI-GAME ARENA -->
+  <div id="playGameArenaModal" onclick="if(event.target===this) closePlayGameArena()" class="dialog-firework-transition fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="dialog-firework-transition bg-cream border-4 border-antiqueGold rounded-3xl max-w-2xl w-full p-5 sm:p-7 shadow-2xl max-h-[94vh] overflow-y-auto">
+      <div class="flex items-start justify-between border-b border-antiqueGold pb-3">
+        <div>
+          <span id="arenaBadge" class="px-2.5 py-0.5 rounded-full bg-evergreen text-goldBright text-[11px] font-bold uppercase">Paid Pass Verified</span>
+          <h3 id="arenaGameTitle" class="font-serifDisplay font-black text-2xl sm:text-3xl text-evergreen mt-1">Game Title</h3>
+          <p id="arenaGameCategory" class="text-xs font-bold text-cranberry"></p>
+        </div>
+        <button type="button" onclick="closePlayGameArena()" class="text-evergreen/70 hover:text-cranberry text-2xl font-bold leading-none">&times;</button>
+      </div>
+
+      <div class="mt-3 bg-white p-3.5 rounded-2xl border border-antiqueGold space-y-1.5 text-xs sm:text-sm">
+        <p class="font-bold text-evergreen">📜 Official Casa Consuelo Game Mechanics:</p>
+        <p id="arenaGameMechanics" class="text-evergreen/85 leading-relaxed"></p>
+        <div class="pt-1 flex flex-wrap gap-2 text-xs font-semibold">
+          <span class="px-2.5 py-1 rounded-lg bg-creamDark text-evergreen">👥 Players: <span id="arenaPlayers"></span></span>
+          <span class="px-2.5 py-1 rounded-lg bg-goldBright/40 text-evergreenDark">🎁 Dorm Prize: <span id="arenaPrize"></span></span>
+        </div>
+      </div>
+
+      <!-- LIVE HEAD-TO-HEAD SCOREBOARD VS SEASON 17 DORMER RIVAL -->
+      <div class="mt-3 bg-evergreenDark text-cream p-4 sm:p-5 rounded-2xl border-2 border-antiqueGold">
+        <div class="grid grid-cols-3 items-center text-center bg-evergreen/90 rounded-xl p-2.5 border border-antiqueGold/40 mb-3">
+          <div>
+            <p class="text-[10px] uppercase tracking-wider text-goldBright font-bold">YOU (DORMER)</p>
+            <p id="arenaPlayerScore" class="font-serifDisplay font-black text-2xl text-white">0</p>
+          </div>
+          <div class="border-x border-antiqueGold/30 px-2">
+            <p class="text-[10px] uppercase tracking-wider text-cream/75 font-bold">TIME LEFT</p>
+            <p id="arenaTimerDisplay" class="font-mono font-black text-xl text-goldBright">15s</p>
+            <p id="arenaModeLabel" class="text-[10px] text-emerald-300 font-semibold">VS MODE</p>
+          </div>
+          <div>
+            <p id="arenaRivalName" class="text-[10px] uppercase tracking-wider text-cranberryBright font-bold truncate">RIVAL: CHOLO</p>
+            <p id="arenaRivalScore" class="font-serifDisplay font-black text-2xl text-white">0</p>
+          </div>
+        </div>
+
+        <!-- DYNAMIC INTERACTIVE GAMEPLAY STAGE -->
+        <div id="arenaInteractiveStage" class="min-h-[210px] bg-evergreen/60 rounded-2xl border border-antiqueGold/30 p-4 flex flex-col items-center justify-center text-center relative overflow-hidden">
+          <p class="font-serifEditorial italic text-lg text-white">
+            Ready to battle your Casa Consuelo Dorm Rival?
+          </p>
+          <button type="button" onclick="startLiveDormMatch()" class="mt-4 px-6 py-3 rounded-2xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-base shadow-lg border-2 border-goldBright transition transform active:scale-95">
+            🎮 Start Live Match vs Rival!
+          </button>
+        </div>
+
+        <p id="arenaResultOutput" class="mt-3 text-center text-xs sm:text-sm font-bold text-goldBright min-h-[22px]"></p>
+      </div>
+
+      <div class="mt-4 flex flex-wrap justify-between items-center gap-2">
+        <button type="button" onclick="openLastReceiptModal()" class="text-xs font-bold text-cranberry hover:underline">
+          🧾 View My PDF Receipt
+        </button>
+        <div class="flex gap-2">
+          <button type="button" onclick="startLiveDormMatch()" class="px-4 py-2 rounded-xl bg-antiqueGold text-evergreenDark font-bold text-xs">
+            🔄 Rematch Rival
+          </button>
+          <button type="button" onclick="closePlayGameArena()" class="px-5 py-2 rounded-xl bg-evergreen text-cream font-bold text-xs">
+            Finish &amp; Exit Booth
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. SEASON 17 CLASS SUPERLATIVES DATA (EXACTLY FROM UPLOADED NOMINEE LISTS)
+    // =========================================================================
+    const superlativesData = [
+      {
+        id: 'mr-consuelo',
+        category: 'Mr. Consuelo',
+        countLabel: '8 finalists',
+        nominees: [
+          'Cholo Pangilinan',
+          'Clyde Joseph T. Dela Cruz',
+          'David V. Leviste',
+          'Dwight Dexter Jay Alvarez',
+          'Jay Vincent S. Flores',
+          'Jerson John A. Salang',
+          'Mark Daniel L. Pangilinan',
+          'Mark Justin G. Leppago'
+        ]
+      },
+      {
+        id: 'ms-consuelo',
+        category: 'Ms. Consuelo',
+        countLabel: '8 finalists',
+        nominees: [
+          'Amber Gabrielle Benicarlo',
+          'Ashley Nicole P. Francisco',
+          'Christine Mojica',
+          'Crisha Nicole D. Briones',
+          'Kyrie Blaze D. Nangel',
+          'Mikhaella Q. Ocampo',
+          'Pearl Jasmine Q. Obidos',
+          'Princess Miel V. Dela Cruz'
+        ]
+      },
+      {
+        id: 'life-of-the-party',
+        category: 'Life of the Party',
+        countLabel: '6 finalists',
+        nominees: [
+          'Ashley Nicole P. Francisco',
+          'Cholo Pangilinan',
+          'David V. Leviste',
+          'Jairus Luc Kriztorei J. Lagon',
+          'Jerson John A. Salang',
+          'Pearl Jasmine Q. Obidos'
+        ]
+      },
+      {
+        id: 'personality-plus',
+        category: 'Personality Plus',
+        countLabel: '6 finalists',
+        nominees: [
+          'Ashley Nicole P. Francisco',
+          'David V. Leviste',
+          'Justin Kyle D. Nangel',
+          'Kyrie Blaze D. Nangel',
+          'Mark Henry P. Bronzal',
+          'Pearl Jasmine Q. Obidos'
+        ]
+      },
+      {
+        id: 'class-genius',
+        category: 'Class Genius',
+        countLabel: '6 finalists',
+        nominees: [
+          'Brent Bryley D. Datuin',
+          'Cyrus Jun C. Mesina',
+          'David V. Leviste',
+          'Dhayne Russel S. Garcia',
+          'Regio Noel P. De Vera',
+          'Ween Anya M. Mapaye'
+        ]
+      },
+      {
+        id: 'most-athletic',
+        category: 'Most Athletic',
+        countLabel: '6 finalists',
+        nominees: [
+          'Cholo Pangilinan',
+          'Clyde Joseph T. Dela Cruz',
+          'Franck Marthy G. Bote',
+          'Mark Justin G. Leppago',
+          'Nathaniel D. Asi',
+          'Prince Ardee M. Romero'
+        ]
+      },
+      {
+        id: 'class-musician',
+        category: 'Class Musician',
+        countLabel: '6 finalists',
+        nominees: [
+          'Alexandre Noel C. Castillo',
+          'Arthur Casimiro M. Mapaye',
+          'Ethan James F. Lacson',
+          'Ma. Vianca Charlene A. Valencia',
+          'Maria Stephane A. Tiaga',
+          'Mikhaella Q. Ocampo'
+        ]
+      },
+      {
+        id: 'best-dressed',
+        category: 'Best Dressed',
+        countLabel: '6 finalists',
+        nominees: [
+          'Amber Gabrielle Benicarlo',
+          'Clyde Joseph T. Dela Cruz',
+          'Euri G. Espino',
+          'Ianna Alexis T. Cariño',
+          'Jerson John A. Salang',
+          'Mikhaella Q. Ocampo'
+        ]
+      },
+      {
+        id: 'best-hair',
+        category: 'Best Hair',
+        countLabel: '6 finalists',
+        nominees: [
+          'Christine Mojica',
+          'Katharine Mica D. Trugo',
+          'Lance T. Sabio',
+          'Mark Henry P. Bronzal',
+          'Mikhaella Q. Ocampo',
+          'Nathaniel D. Asi'
+        ]
+      },
+      {
+        id: 'resident-comedian',
+        category: 'Resident Comedian',
+        countLabel: '6 finalists',
+        nominees: [
+          'Arthur Casimiro M. Mapaye',
+          'Cholo Pangilinan',
+          'Ethan James F. Lacson',
+          'Jairus Luc Kriztorei J. Lagon',
+          'Noel Gerard D. Gob',
+          'Regio Noel P. De Vera'
+        ]
+      },
+      {
+        id: 'most-likely-famous',
+        category: 'Most Likely to Be Famous',
+        countLabel: '6 finalists',
+        nominees: [
+          'Aeron Patrick B. Daquioag',
+          'Clyde Joseph T. Dela Cruz',
+          'Cyril Benedict B. Daquioag',
+          'David V. Leviste',
+          'Jerson John A. Salang',
+          'Mikhaella Q. Ocampo'
+        ]
+      },
+      {
+        id: 'cutest-couple',
+        category: 'The Cutest Couple',
+        countLabel: '2 finalist pairs',
+        nominees: [
+          'Cholo Pangilinan & Pearl Jasmine Q. Obidos',
+          'Cyrus Jun C. Mesina & Eula G. Espino'
+        ]
+      }
+    ];
+
+    // Store interactive cheers/votes per category+nominee
+    let cheerCounts = {};
+    let revealedWinners = {};
+
+    // =========================================================================
+    // 2. TOAST NOTIFICATION HELPER (NO ALERT())
+    // =========================================================================
+    let toastTimeout = null;
+    function showToast(title, message) {
+      const banner = document.getElementById('toastBanner');
+      document.getElementById('toastTitle').textContent = title;
+      document.getElementById('toastMessage').textContent = message;
+      banner.classList.remove('translate-x-[120%]');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(hideToast, 4500);
+    }
+    function hideToast() {
+      document.getElementById('toastBanner').classList.add('translate-x-[120%]');
+    }
+
+    // =========================================================================
+    // 3. TWINKLING FAIRY LIGHTS GENERATOR
+    // =========================================================================
+    function initFairyLights() {
+      const row = document.getElementById('fairyLightsRow');
+      const colors = ['#E9C46A', '#C1292E', '#52B788', '#F7F3EA', '#D4A373'];
+      const count = Math.min(36, Math.floor(window.innerWidth / 34));
+      row.innerHTML = '';
+      for (let i = 0; i < count; i++) {
+        const bulb = document.createElement('span');
+        const c = colors[i % colors.length];
+        bulb.className = 'fairy-bulb inline-block w-2.5 h-2.5 rounded-full';
+        bulb.style.backgroundColor = c;
+        bulb.style.boxShadow = `0 0 8px ${c}`;
+        row.appendChild(bulb);
+      }
+    }
+
+    // =========================================================================
+    // 4. SUPERLATIVES TABLE RENDERING & INTERACTIONS
+    // =========================================================================
+    function populateCategoryFilter() {
+      const select = document.getElementById('categoryFilter');
+      superlativesData.forEach(item => {
+        const opt = document.createElement('option');
+        opt.value = item.id;
+        opt.textContent = `${item.category} (${item.countLabel})`;
+        select.appendChild(opt);
+      });
+    }
+
+    function renderSuperlativesTable() {
+      const tbody = document.getElementById('superlativesTableBody');
+      const searchVal = document.getElementById('nomineeSearch').value.trim().toLowerCase();
+      const catFilter = document.getElementById('categoryFilter').value;
+
+      tbody.innerHTML = '';
+      let visibleRows = 0;
+
+      superlativesData.forEach((item, idx) => {
+        if (catFilter !== 'ALL' && item.id !== catFilter) return;
+
+        const matchesCategory = item.category.toLowerCase().includes(searchVal);
+        const matchingNominees = item.nominees.filter(n => n.toLowerCase().includes(searchVal));
+
+        if (searchVal && !matchesCategory && matchingNominees.length === 0) return;
+        visibleRows++;
+
+        const nomineesToShow = (searchVal && !matchesCategory) ? matchingNominees : item.nominees;
+        const winnerName = revealedWinners[item.id] || null;
+
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-cream/60 transition align-top';
+
+        const badgesHtml = nomineesToShow.map(nominee => {
+          const key = `${item.id}::${nominee}`;
+          const count = cheerCounts[key] || 0;
+          const isWinner = winnerName === nominee;
+          const isHighlighted = searchVal && nominee.toLowerCase().includes(searchVal);
+
+          return `
+            <button
+              onclick="cheerNominee('${item.id}', '${nominee.replace(/'/g, "\\'")}')"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-medium border transition shadow-sm
+              ${isWinner
+                ? 'bg-goldBright text-evergreenDark border-cranberry font-bold ring-2 ring-cranberry'
+                : isHighlighted
+                  ? 'bg-cranberry text-white border-cranberry'
+                  : 'bg-cream hover:bg-creamDark text-evergreen border-antiqueGold'}"
+              title="Click to cheer for ${nominee}"
+            >
+              ${isWinner ? '<span>👑</span>' : ''}
+              <span>${nominee}</span>
+              <span class="ml-1 px-1.5 py-0.5 rounded-full text-[11px] font-bold ${isWinner ? 'bg-cranberry text-white' : 'bg-evergreen/10 text-evergreen'}">
+                ❤️ ${count}
+              </span>
+            </button>
+          `;
+        }).join('');
+
+        tr.innerHTML = `
+          <td class="py-4 px-4 font-serifDisplay font-bold text-evergreen/60">${idx + 1}</td>
+          <td class="py-4 px-4 min-w-[180px]">
+            <div class="w-8 h-1 bg-cranberry mb-1.5 rounded-full"></div>
+            <p class="font-serifDisplay font-bold text-lg text-evergreen leading-snug">${item.category}</p>
+            <p class="text-xs text-evergreen/70 mt-0.5">${item.countLabel}</p>
+            ${winnerName ? `<span class="mt-2 inline-block px-2.5 py-0.5 rounded-full bg-cranberry text-white text-[11px] font-bold">Winner: ${winnerName}</span>` : ''}
+          </td>
+          <td class="py-4 px-4">
+            <div class="flex flex-wrap gap-2">
+              ${badgesHtml}
+            </div>
+          </td>
+          <td class="py-4 px-4 text-center min-w-[175px]">
+            <div class="flex flex-col gap-2">
+              <button onclick="aiAnnounceCategory('${item.id}')" class="px-3 py-1.5 rounded-xl bg-evergreen hover:bg-evergreenDark text-cream text-xs font-semibold transition flex items-center justify-center gap-1">
+                <span>🎙️</span> <span>AI Read Nominees</span>
+              </button>
+              <button onclick="revealCategoryWinner('${item.id}')" class="px-3 py-1.5 rounded-xl bg-cranberry hover:bg-cranberryBright text-white text-xs font-bold shadow transition flex items-center justify-center gap-1">
+                <span>🏆</span> <span>Pick Winner</span>
+              </button>
+            </div>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      if (visibleRows === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="4" class="py-8 px-4 text-center text-evergreen/70 italic">
+              No nominees matched "${searchVal}". Try clearing your search filter.
+            </td>
+          </tr>
+        `;
+      }
+    }
+
+    function cheerNominee(catId, nominee) {
+      const key = `${catId}::${nominee}`;
+      cheerCounts[key] = (cheerCounts[key] || 0) + 1;
+      playSFX('sleigh');
+      renderSuperlativesTable();
+      showToast('Cheer Recorded!', `You cheered for ${nominee}! (${cheerCounts[key]} cheers)`);
+    }
+
+    function resetVotes() {
+      cheerCounts = {};
+      revealedWinners = {};
+      const spotlight = document.getElementById('winnerSpotlight');
+      if (!spotlight.classList.contains('hidden')) {
+        dismissDialogWithFireworks('winnerSpotlight');
+      }
+      renderSuperlativesTable();
+      showToast('Reset Complete', 'All live cheers and winner spotlights have been reset.');
+    }
+
+    // =========================================================================
+    // 4B. 2-SECOND FIREWORKS GLOW FADE-OUT FOR ALL DIALOG BOXES & MODALS
+    // =========================================================================
+    const activeDissolvingDialogs = new Set();
+
+    function dismissDialogWithFireworks(elementId, triggerWelcomeSong = false) {
+      const el = document.getElementById(elementId);
+      if (!el || el.classList.contains('hidden') || activeDissolvingDialogs.has(elementId)) return;
+
+      activeDissolvingDialogs.add(elementId);
+      ensureAudioCtx();
+
+      // Calculate center and corners of the dialog box for fireworks bursts
+      const targetCard = el.firstElementChild || el;
+      const rect = targetCard.getBoundingClientRect();
+      const cx = rect.width > 0 ? rect.left + rect.width / 2 : window.innerWidth / 2;
+      const cy = rect.height > 0 ? rect.top + rect.height / 2 : window.innerHeight / 2;
+
+      // Apply 2-second ease fade + radiant golden-cranberry glow dissolve
+      el.classList.add('dialog-firework-transition', 'dialog-firework-dissolve');
+      if (targetCard !== el) {
+        targetCard.classList.add('dialog-firework-transition', 'dialog-firework-dissolve');
+      }
+
+      // Launch multi-stage fireworks & crackles across the 2-second fade duration
+      launchFireworkBurst(cx, cy);
+      playSFX('boom');
+      playSFX('sleigh');
+
+      setTimeout(() => {
+        launchFireworkBurst(cx - Math.min(140, rect.width * 0.32), cy - 35);
+        launchFireworkBurst(cx + Math.min(140, rect.width * 0.32), cy + 35);
+      }, 450);
+
+      setTimeout(() => {
+        launchFireworkBurst(cx, cy - 45);
+        playSFX('sleigh');
+      }, 1050);
+
+      if (triggerWelcomeSong && !isMusicPlaying) {
+        selectAndPlaySong(0);
+        showToast('Lusis & Carols Active!', 'Move your mouse anywhere for glowing lusis sparklers & crackle SFX!');
+      }
+
+      // Clean up after the full 2.0-second ease transition finishes
+      setTimeout(() => {
+        el.classList.add('hidden');
+        el.classList.remove('dialog-firework-dissolve');
+        if (targetCard !== el) {
+          targetCard.classList.remove('dialog-firework-dissolve');
+        }
+        activeDissolvingDialogs.delete(elementId);
+      }, 2000);
+    }
+
+    function openPosterLightbox(title, bodyText) {
+      const modal = document.getElementById('posterLightboxModal');
+      document.getElementById('posterLightboxTitle').textContent = title;
+      document.getElementById('posterLightboxBody').textContent = bodyText;
+      modal.classList.remove('hidden', 'dialog-firework-dissolve');
+      activeDissolvingDialogs.delete('posterLightboxModal');
+      playSFX('sleigh');
+    }
+
+    // =========================================================================
+    // 5. AI VOICE ANNOUNCER (WEB SPEECH API)
+    // =========================================================================
+    function speakText(text) {
+      if (!('speechSynthesis' in window)) {
+        showToast('AI Voice Notice', text);
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.rate = 0.98;
+      utterance.pitch = 1.05;
+      utterance.volume = parseFloat(document.getElementById('masterVolume').value || 0.8);
+
+      const voices = window.speechSynthesis.getVoices();
+      const preferred = voices.find(v => v.lang.includes('en') && (v.name.includes('Samantha') || v.name.includes('Google') || v.name.includes('Natural')));
+      if (preferred) utterance.voice = preferred;
+
+      window.speechSynthesis.speak(utterance);
+    }
+
+    function stopSpeech() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      showToast('AI Host Muted', 'Speech synthesis stopped.');
+    }
+
+    function speakCustomInput() {
+      const txt = document.getElementById('customVoiceText').value.trim();
+      if (txt) {
+        showToast('AI Host Speaking', txt);
+        speakText(txt);
+      }
+    }
+
+    function aiAnnounceWelcome() {
+      const msg = "Welcome dormers to Casa Consuelo Christmas Party 2026: Growing in Goodness! Celebrating Season 17 on Friday, December 11, 2026! Enjoy the food, games, holiday beverages, and our Class Superlatives Awarding. Merry Christmas everyone!";
+      showToast('AI Host Announcement', msg);
+      launchGrandFinale();
+      speakText(msg);
+    }
+
+    function aiAnnounceCategory(catId) {
+      const item = superlativesData.find(c => c.id === catId);
+      if (!item) return;
+      const msg = `The final nominees for ${item.category} are: ${item.nominees.join(', ')}.`;
+      showToast(`Nominees: ${item.category}`, msg);
+      speakText(msg);
+    }
+
+    function revealCategoryWinner(catId) {
+      const item = superlativesData.find(c => c.id === catId);
+      if (!item) return;
+
+      // Pick winner weighted by cheers if any exist, otherwise random finalist
+      let pool = [];
+      item.nominees.forEach(n => {
+        const c = cheerCounts[`${catId}::${n}`] || 0;
+        const weight = 1 + c * 2;
+        for (let i = 0; i < weight; i++) pool.push(n);
+      });
+      const chosen = pool[Math.floor(Math.random() * pool.length)];
+
+      playSFX('drumroll');
+      showToast('Drumroll Please...', `Selecting the Season 17 winner for ${item.category}...`);
+
+      setTimeout(() => {
+        revealedWinners[catId] = chosen;
+        renderSuperlativesTable();
+
+        const spotlight = document.getElementById('winnerSpotlight');
+        document.getElementById('winnerCategoryDisplay').textContent = `Season 17 • ${item.category}`;
+        document.getElementById('winnerNameDisplay').textContent = chosen;
+        activeDissolvingDialogs.delete('winnerSpotlight');
+        spotlight.classList.remove('hidden', 'dialog-firework-dissolve');
+        spotlight.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+        playSFX('fanfare');
+        launchGrandFinale();
+        const announceMsg = `And the Casa Consuelo Season 17 award for ${item.category} goes to... ${chosen}! Congratulations!`;
+        speakText(announceMsg);
+      }, 1400);
+    }
+
+    // =========================================================================
+    // 6. BUILT-IN WEB AUDIO HOLIDAY & NEW YEAR SYNTHESIZER + SOUND EFFECTS
+    // =========================================================================
+    let audioCtx = null;
+    let isMusicPlaying = false;
+    let currentSongIndex = 0;
+    let currentNoteStep = 0;
+    let noteTimeout = null;
+
+    function ensureAudioCtx() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) {
+          audioCtx = new AudioContextClass();
+        }
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+    }
+
+    const N = {
+      C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23, G4: 392.00, A4: 440.00, Bb4: 466.16, B4: 493.88,
+      C5: 523.25, D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99, A5: 880.00, R: 0
+    };
+
+    const songs = [
+      {
+        title: 'Jingle Bells',
+        tempo: 230,
+        notes: [
+          [N.E4,1],[N.E4,1],[N.E4,2], [N.E4,1],[N.E4,1],[N.E4,2],
+          [N.E4,1],[N.G4,1],[N.C4,1.5],[N.D4,0.5],[N.E4,4],
+          [N.F4,1],[N.F4,1],[N.F4,1.5],[N.F4,0.5], [N.F4,1],[N.E4,1],[N.E4,1],[N.E4,0.5],[N.E4,0.5],
+          [N.E4,1],[N.D4,1],[N.D4,1],[N.E4,1],[N.D4,2],[N.G4,2]
+        ]
+      },
+      {
+        title: 'We Wish You a Merry Christmas',
+        tempo: 250,
+        notes: [
+          [N.C4,1],[N.F4,1],[N.F4,0.5],[N.G4,0.5],[N.F4,0.5],[N.E4,0.5],[N.D4,1],[N.D4,1],
+          [N.D4,1],[N.G4,1],[N.G4,0.5],[N.A4,0.5],[N.G4,0.5],[N.F4,0.5],[N.E4,1],[N.C4,1],
+          [N.C4,1],[N.A4,1],[N.A4,0.5],[N.Bb4,0.5],[N.A4,0.5],[N.G4,0.5],[N.F4,1],[N.D4,1],
+          [N.C4,0.5],[N.C4,0.5],[N.D4,1],[N.G4,1],[N.E4,1],[N.F4,2]
+        ]
+      },
+      {
+        title: 'Auld Lang Syne (New Year)',
+        tempo: 300,
+        notes: [
+          [N.C4,1],[N.F4,1.5],[N.F4,0.5],[N.F4,1],[N.A4,1],
+          [N.G4,1.5],[N.F4,0.5],[N.G4,1],[N.A4,1],
+          [N.F4,1.5],[N.F4,0.5],[N.A4,1],[N.C5,1],
+          [N.D5,3],[N.R,1],
+          [N.D5,1],[N.C5,1.5],[N.A4,0.5],[N.A4,1],[N.F4,1],
+          [N.G4,1.5],[N.F4,0.5],[N.G4,1],[N.A4,1],
+          [N.F4,1.5],[N.D4,0.5],[N.D4,1],[N.C4,1],
+          [N.F4,3],[N.R,1]
+        ]
+      },
+      {
+        title: 'Deck the Halls',
+        tempo: 220,
+        notes: [
+          [N.G5,1.5],[N.F5,0.5],[N.E5,1],[N.D5,1],[N.C5,1],[N.D5,1],[N.E5,1],[N.C5,1],
+          [N.D5,0.5],[N.E5,0.5],[N.F5,0.5],[N.D5,0.5],[N.E5,1.5],[N.D5,0.5],[N.C5,1],[N.B4,1],[N.C5,2]
+        ]
+      }
+    ];
+
+    function playTone(freq, durationSec, type = 'triangle', volumeScale = 1) {
+      if (!freq || freq <= 0) return;
+      ensureAudioCtx();
+      if (!audioCtx) return;
+      const masterVol = parseFloat(document.getElementById('masterVolume').value || 0.45);
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+
+      const peak = Math.max(0.001, masterVol * 0.35 * volumeScale);
+      gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(peak, audioCtx.currentTime + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + durationSec);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + durationSec + 0.02);
+    }
+
+    function scheduleNextNote() {
+      if (!isMusicPlaying) return;
+      const song = songs[currentSongIndex];
+      const [freq, beats] = song.notes[currentNoteStep];
+      const stepMs = song.tempo * beats;
+
+      if (freq > 0) {
+        playTone(freq, (stepMs / 1000) * 0.9, 'triangle', 1.0);
+        playTone(freq * 0.5, (stepMs / 1000) * 0.85, 'sine', 0.45);
+      }
+
+      currentNoteStep = (currentNoteStep + 1) % song.notes.length;
+      noteTimeout = setTimeout(scheduleNextNote, stepMs);
+    }
+
+    function selectAndPlaySong(idx) {
+      ensureAudioCtx();
+      currentSongIndex = idx;
+      currentNoteStep = 0;
+      clearTimeout(noteTimeout);
+      isMusicPlaying = true;
+      updateMusicUI();
+      scheduleNextNote();
+      showToast('Now Playing', `${songs[idx].title} — Casa Consuelo Holiday Jukebox`);
+    }
+
+    function toggleMusicPlay() {
+      ensureAudioCtx();
+      if (isMusicPlaying) {
+        isMusicPlaying = false;
+        clearTimeout(noteTimeout);
+      } else {
+        isMusicPlaying = true;
+        scheduleNextNote();
+      }
+      updateMusicUI();
+    }
+
+    function stopMusic() {
+      isMusicPlaying = false;
+      currentNoteStep = 0;
+      clearTimeout(noteTimeout);
+      updateMusicUI();
+    }
+
+    function updateMusicUI() {
+      const song = songs[currentSongIndex];
+      document.getElementById('nowPlayingBadge').textContent = isMusicPlaying ? `Playing: ${song.title}` : 'Paused';
+      document.getElementById('quickMusicIcon').textContent = isMusicPlaying ? '⏸' : '🎵';
+      document.getElementById('quickMusicLabel').textContent = isMusicPlaying ? song.title : 'Play Carols';
+
+      document.querySelectorAll('.song-btn').forEach((btn, i) => {
+        if (i === currentSongIndex && isMusicPlaying) {
+          btn.classList.add('ring-2', 'ring-goldBright', 'bg-cranberry/80');
+        } else {
+          btn.classList.remove('ring-2', 'ring-goldBright', 'bg-cranberry/80');
+        }
+      });
+    }
+
+    function playSFX(type) {
+      ensureAudioCtx();
+      if (!audioCtx) return;
+      const vol = parseFloat(document.getElementById('masterVolume').value || 0.5);
+
+      if (type === 'drumroll') {
+        for (let i = 0; i < 18; i++) {
+          setTimeout(() => {
+            playTone(110 + (i % 3) * 15, 0.06, 'sawtooth', 0.25);
+          }, i * 65);
+        }
+      } else if (type === 'fanfare') {
+        const notes = [N.C4, N.E4, N.G4, N.C5, N.G4, N.C5];
+        const times = [0, 110, 220, 340, 520, 680];
+        notes.forEach((f, i) => {
+          setTimeout(() => playTone(f, i === 5 ? 0.65 : 0.18, 'sawtooth', 0.35), times[i]);
+        });
+      } else if (type === 'sleigh') {
+        for (let i = 0; i < 6; i++) {
+          setTimeout(() => {
+            playTone(2400 + Math.random() * 900, 0.08, 'sine', 0.2);
+          }, i * 55);
+        }
+      } else if (type === 'boom' || type === 'applause') {
+        const duration = type === 'boom' ? 0.75 : 1.4;
+        const bufferSize = Math.floor(audioCtx.sampleRate * duration);
+        const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) {
+          data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (audioCtx.sampleRate * (type === 'boom' ? 0.18 : 0.65)));
+        }
+        const noise = audioCtx.createBufferSource();
+        noise.buffer = buffer;
+
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = type === 'boom' ? 'lowpass' : 'bandpass';
+        filter.frequency.value = type === 'boom' ? 280 : 1200;
+
+        const gain = audioCtx.createGain();
+        gain.gain.value = vol * (type === 'boom' ? 0.6 : 0.35);
+
+        noise.connect(filter);
+        filter.connect(gain);
+        gain.connect(audioCtx.destination);
+        noise.start();
+      }
+    }
+
+    // =========================================================================
+    // 7. INTERACTIVE FIREWORKS, MOUSE LUSIS (SPARKLER) & SNOWFALL ANIMATIONS
+    // =========================================================================
+    const fwCanvas = document.getElementById('fireworksCanvas');
+    const fwCtx = fwCanvas.getContext('2d');
+    const snowCanvas = document.getElementById('snowCanvas');
+    const snowCtx = snowCanvas.getContext('2d');
+
+    let particles = [];
+    let lusisSparks = [];
+    let snowflakes = [];
+    let autoFireworks = true;
+    let snowEnabled = true;
+    let lusisEnabled = true;
+
+    let pointerX = -200;
+    let pointerY = -200;
+    let lastPointerX = -200;
+    let lastPointerY = -200;
+    let lastPointerMoveTime = 0;
+    let lastLusisSoundTime = 0;
+
+    function toggleLusisSparkler() {
+      lusisEnabled = !lusisEnabled;
+      document.getElementById('lusisToggleLabel').textContent = `Lusis: ${lusisEnabled ? 'ON' : 'OFF'}`;
+      showToast('Lusis Sparkler', lusisEnabled ? 'Mouse sparkler trail & crackle SFX enabled!' : 'Mouse sparkler paused.');
+    }
+
+    function playLusisCrackle(speed = 10) {
+      if (!audioCtx || audioCtx.state !== 'running') return;
+      const vol = parseFloat(document.getElementById('masterVolume').value || 0.45);
+      if (vol <= 0.01) return;
+
+      const duration = 0.065;
+      const bufferSize = Math.floor(audioCtx.sampleRate * duration);
+      const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let i = 0; i < bufferSize; i++) {
+        const spike = Math.random() > 0.86 ? 2.4 : 0.65;
+        data[i] = (Math.random() * 2 - 1) * spike * Math.exp(-i / (bufferSize * 0.45));
+      }
+
+      const noise = audioCtx.createBufferSource();
+      noise.buffer = buffer;
+
+      const filter = audioCtx.createBiquadFilter();
+      filter.type = 'bandpass';
+      filter.frequency.value = 3200 + Math.random() * 2600;
+      filter.Q.value = 1.8;
+
+      const gain = audioCtx.createGain();
+      const velocityBoost = Math.min(1.4, 0.55 + speed / 35);
+      gain.gain.value = vol * 0.16 * velocityBoost;
+
+      noise.connect(filter);
+      filter.connect(gain);
+      gain.connect(audioCtx.destination);
+      noise.start();
+    }
+
+    function spawnLusisSparks(x, y, vxBase = 0, vyBase = 0, count = 7) {
+      const sparkColors = ['#FFFFFF', '#FFFBEB', '#FDE047', '#FBBF24', '#F59E0B', '#FB7185', '#34D399'];
+      for (let i = 0; i < count; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = Math.random() * 4.4 + 0.8;
+        const isBranch = Math.random() > 0.62;
+        lusisSparks.push({
+          x,
+          y,
+          px: x,
+          py: y,
+          vx: Math.cos(angle) * speed + vxBase * 0.18,
+          vy: Math.sin(angle) * speed + vyBase * 0.18 - 0.5,
+          alpha: 1,
+          decay: Math.random() * 0.035 + 0.024,
+          color: sparkColors[Math.floor(Math.random() * sparkColors.length)],
+          width: isBranch ? 1.8 : 1.2
+        });
+      }
+    }
+
+    function handlePointerMove(clientX, clientY) {
+      if (!lusisEnabled) return;
+      const now = performance.now();
+      pointerX = clientX;
+      pointerY = clientY;
+      lastPointerMoveTime = now;
+
+      const dx = lastPointerX < 0 ? 0 : clientX - lastPointerX;
+      const dy = lastPointerY < 0 ? 0 : clientY - lastPointerY;
+      const dist = Math.hypot(dx, dy);
+
+      const steps = Math.min(6, Math.max(1, Math.floor(dist / 10)));
+      for (let s = 0; s < steps; s++) {
+        const t = s / steps;
+        const ix = lastPointerX < 0 ? clientX : lastPointerX + dx * t;
+        const iy = lastPointerY < 0 ? clientY : lastPointerY + dy * t;
+        spawnLusisSparks(ix, iy, dx * 0.25, dy * 0.25, 4);
+      }
+
+      if (dist > 2 && now - lastLusisSoundTime > 45) {
+        playLusisCrackle(dist);
+        lastLusisSoundTime = now;
+      }
+
+      lastPointerX = clientX;
+      lastPointerY = clientY;
+    }
+
+    window.addEventListener('mousemove', (e) => {
+      handlePointerMove(e.clientX, e.clientY);
+    }, { passive: true });
+
+    window.addEventListener('touchmove', (e) => {
+      if (e.touches && e.touches[0]) {
+        handlePointerMove(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    function resizeCanvases() {
+      fwCanvas.width = window.innerWidth;
+      fwCanvas.height = window.innerHeight;
+      snowCanvas.width = window.innerWidth;
+      snowCanvas.height = window.innerHeight;
+    }
+
+    function initSnow() {
+      snowflakes = [];
+      const count = Math.min(90, Math.floor(window.innerWidth / 15));
+      for (let i = 0; i < count; i++) {
+        snowflakes.push({
+          x: Math.random() * window.innerWidth,
+          y: Math.random() * window.innerHeight,
+          r: Math.random() * 3 + 1.2,
+          speedY: Math.random() * 1.1 + 0.4,
+          drift: Math.random() * 0.6 - 0.3
+        });
+      }
+    }
+
+    const festiveColors = ['#E9C46A', '#C1292E', '#52B788', '#F7F3EA', '#FF9F1C', '#FFBF69'];
+
+    function launchFireworkBurst(x, y) {
+      const color1 = festiveColors[Math.floor(Math.random() * festiveColors.length)];
+      const color2 = festiveColors[Math.floor(Math.random() * festiveColors.length)];
+      const count = 55;
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() * 0.15);
+        const speed = Math.random() * 5.2 + 1.8;
+        particles.push({
+          x,
+          y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          alpha: 1,
+          decay: Math.random() * 0.018 + 0.012,
+          color: i % 2 === 0 ? color1 : color2,
+          size: Math.random() * 2.8 + 1.5
+        });
+      }
+    }
+
+    function launchGrandFinale() {
+      for (let i = 0; i < 7; i++) {
+        setTimeout(() => {
+          const rx = window.innerWidth * (0.15 + Math.random() * 0.7);
+          const ry = window.innerHeight * (0.12 + Math.random() * 0.45);
+          launchFireworkBurst(rx, ry);
+          if (i % 2 === 0) playSFX('boom');
+        }, i * 240);
+      }
+    }
+
+    function toggleAutoFireworks() {
+      autoFireworks = !autoFireworks;
+      document.getElementById('autoFireworksText').textContent = `Auto Fireworks: ${autoFireworks ? 'ON' : 'OFF'}`;
+    }
+
+    function toggleSnow() {
+      snowEnabled = !snowEnabled;
+      document.getElementById('snowToggleText').textContent = `Snowfall: ${snowEnabled ? 'ON' : 'OFF'}`;
+      if (!snowEnabled) snowCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+    }
+
+    document.addEventListener('click', (e) => {
+      ensureAudioCtx();
+      if (e.target.closest('button, input, select, a, textarea, #welcomeModal, #sourceCodeModal, #posterLightboxModal, #winnerSpotlight')) return;
+      launchFireworkBurst(e.clientX, e.clientY);
+      spawnLusisSparks(e.clientX, e.clientY, 0, 0, 18);
+      playSFX('boom');
+    });
+
+    function animateVisuals() {
+      fwCtx.clearRect(0, 0, fwCanvas.width, fwCanvas.height);
+
+      if (lusisEnabled && performance.now() - lastPointerMoveTime < 220 && pointerX >= 0) {
+        fwCtx.save();
+        const grad = fwCtx.createRadialGradient(pointerX, pointerY, 1, pointerX, pointerY, 26);
+        grad.addColorStop(0, 'rgba(255, 255, 255, 0.98)');
+        grad.addColorStop(0.3, 'rgba(253, 224, 71, 0.85)');
+        grad.addColorStop(0.65, 'rgba(245, 158, 11, 0.35)');
+        grad.addColorStop(1, 'rgba(239, 68, 68, 0)');
+        fwCtx.fillStyle = grad;
+        fwCtx.beginPath();
+        fwCtx.arc(pointerX, pointerY, 26, 0, Math.PI * 2);
+        fwCtx.fill();
+
+        fwCtx.strokeStyle = 'rgba(255, 251, 235, 0.9)';
+        fwCtx.lineWidth = 1.6;
+        const flareLen = 12 + Math.random() * 8;
+        fwCtx.beginPath();
+        fwCtx.moveTo(pointerX - flareLen, pointerY);
+        fwCtx.lineTo(pointerX + flareLen, pointerY);
+        fwCtx.moveTo(pointerX, pointerY - flareLen);
+        fwCtx.lineTo(pointerX, pointerY + flareLen);
+        fwCtx.stroke();
+        fwCtx.restore();
+      }
+
+      for (let i = lusisSparks.length - 1; i >= 0; i--) {
+        const sp = lusisSparks[i];
+        sp.px = sp.x;
+        sp.py = sp.y;
+        sp.x += sp.vx;
+        sp.y += sp.vy;
+        sp.vy += 0.14;
+        sp.vx *= 0.96;
+        sp.alpha -= sp.decay;
+
+        if (sp.alpha <= 0) {
+          lusisSparks.splice(i, 1);
+          continue;
+        }
+        fwCtx.save();
+        fwCtx.globalAlpha = sp.alpha;
+        fwCtx.strokeStyle = sp.color;
+        fwCtx.lineWidth = sp.width;
+        fwCtx.lineCap = 'round';
+        fwCtx.beginPath();
+        fwCtx.moveTo(sp.px, sp.py);
+        fwCtx.lineTo(sp.x - sp.vx * 1.4, sp.y - sp.vy * 1.4);
+        fwCtx.stroke();
+        fwCtx.restore();
+      }
+
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.06;
+        p.vx *= 0.985;
+        p.alpha -= p.decay;
+
+        if (p.alpha <= 0) {
+          particles.splice(i, 1);
+          continue;
+        }
+        fwCtx.save();
+        fwCtx.globalAlpha = p.alpha;
+        fwCtx.fillStyle = p.color;
+        fwCtx.beginPath();
+        fwCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        fwCtx.fill();
+        fwCtx.restore();
+      }
+
+      if (snowEnabled) {
+        snowCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+        snowCtx.fillStyle = 'rgba(255, 255, 255, 0.78)';
+        snowflakes.forEach(s => {
+          s.y += s.speedY;
+          s.x += s.drift;
+          if (s.y > snowCanvas.height) {
+            s.y = -5;
+            s.x = Math.random() * snowCanvas.width;
+          }
+          if (s.x > snowCanvas.width) s.x = 0;
+          if (s.x < 0) s.x = snowCanvas.width;
+
+          snowCtx.beginPath();
+          snowCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          snowCtx.fill();
+        });
+      }
+
+      requestAnimationFrame(animateVisuals);
+    }
+
+    setInterval(() => {
+      if (autoFireworks && document.visibilityState === 'visible') {
+        const rx = window.innerWidth * (0.15 + Math.random() * 0.7);
+        const ry = window.innerHeight * (0.12 + Math.random() * 0.38);
+        launchFireworkBurst(rx, ry);
+      }
+    }, 2600);
+
+    // =========================================================================
+    // 8. COPY FULL WEBSITE SOURCE CODE MODAL
+    // =========================================================================
+    function openSourceCodeModal() {
+      const modal = document.getElementById('sourceCodeModal');
+      const textarea = document.getElementById('sourceCodeTextarea');
+      activeDissolvingDialogs.delete('sourceCodeModal');
+      modal.classList.remove('hidden', 'dialog-firework-dissolve');
+      textarea.value = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+    }
+
+    function closeSourceCodeModal() {
+      dismissDialogWithFireworks('sourceCodeModal');
+    }
+
+    function copyFullWebsiteCode() {
+      const textarea = document.getElementById('sourceCodeTextarea');
+      textarea.select();
+      textarea.setSelectionRange(0, 999999);
+      try {
+        document.execCommand('copy');
+        showToast('Code Copied!', 'Full standalone HTML code copied to your clipboard!');
+      } catch (err) {
+        showToast('Copy Ready', 'Press Ctrl+C (or Cmd+C) inside the code box to copy.');
+      }
+    }
+
+    // =========================================================================
+    // 8B. COMPLETE 30-SONG CHRISTMAS & NEW YEAR PARTY SETLIST
+    // =========================================================================
+    const partySongsCatalog = [
+      { title: 'Christmas in Our Hearts', artist: 'Jose Mari Chan (OPM Classic)', category: 'OPM Christmas', segment: 'Opening & Dinner', synthIdx: 1 },
+      { title: 'Star ng Pasko', artist: 'ABS-CBN All-Star (OPM Anthem)', category: 'OPM Christmas', segment: 'Voices of Consuelo Choir', synthIdx: 3 },
+      { title: 'Pasko Na Sinta Ko', artist: 'Gary Valenciano', category: 'OPM Christmas', segment: 'Candlelight Serenade', synthIdx: 2 },
+      { title: 'Kumukutikutitap', artist: 'Ryan Cayabyab', category: 'OPM Christmas', segment: 'Door Decorating Judging', synthIdx: 0 },
+      { title: 'Sana Ngayong Pasko', artist: 'Ariel Rivera', category: 'OPM Christmas', segment: 'Fellowship Dinner', synthIdx: 2 },
+      { title: 'Ang Pasko Ay Sumapit', artist: 'Traditional Filipino Carol', category: 'OPM Christmas', segment: 'Opening Parade', synthIdx: 3 },
+      { title: 'Noche Buena', artist: 'Felipe Padilla de Leon', category: 'OPM Christmas', segment: 'Community Feast', synthIdx: 0 },
+      { title: 'Himig ng Pasko', artist: 'APO Hiking Society', category: 'OPM Christmas', segment: 'Choir Showcase', synthIdx: 1 },
+      { title: 'Sa Araw ng Pasko', artist: 'All-Star OPM', category: 'OPM Christmas', segment: 'Community Toast', synthIdx: 1 },
+      { title: 'Tuloy Na Tuloy Pa Rin Ang Pasko', artist: 'Orange & Lemons', category: 'OPM Christmas', segment: 'Dormer Sing-Along', synthIdx: 0 },
+      { title: 'Jingle Bells', artist: 'James Lord Pierpont', category: 'International Carols', segment: 'Party Games Warmup', synthIdx: 0 },
+      { title: 'We Wish You a Merry Christmas', artist: 'Traditional English Carol', category: 'International Carols', segment: 'Grand Toast', synthIdx: 1 },
+      { title: 'Deck the Halls', artist: 'Traditional Welsh Carol', category: 'International Carols', segment: 'North Pole Door Judging', synthIdx: 3 },
+      { title: 'Joy to the World', artist: 'Isaac Watts / Handel', category: 'International Carols', segment: 'Opening Prayer & Hymn', synthIdx: 1 },
+      { title: 'Silent Night', artist: 'Franz Xaver Gruber', category: 'International Carols', segment: 'Growing in Goodness Reflection', synthIdx: 2 },
+      { title: 'O Holy Night', artist: 'Adolphe Adam', category: 'International Carols', segment: 'Voices of Consuelo Solo', synthIdx: 2 },
+      { title: 'Hark! The Herald Angels Sing', artist: 'Felix Mendelssohn', category: 'International Carols', segment: 'Choir Harmony', synthIdx: 1 },
+      { title: 'Santa Claus Is Comin’ to Town', artist: 'J. Fred Coots & Haven Gillespie', category: 'International Carols', segment: 'Gift Exchange', synthIdx: 0 },
+      { title: 'Winter Wonderland', artist: 'Felix Bernard', category: 'International Carols', segment: 'Retro Yearbook Photobooth', synthIdx: 0 },
+      { title: 'Feliz Navidad', artist: 'José Feliciano', category: 'International Carols', segment: 'Dorm Dance Floor', synthIdx: 3 },
+      { title: 'All I Want for Christmas Is You', artist: 'Mariah Carey', category: 'Awarding & Party', segment: 'Season 17 Superlatives Intro', synthIdx: 0 },
+      { title: 'Last Christmas', artist: 'Wham!', category: 'Awarding & Party', segment: 'Cutest Couple Spotlight', synthIdx: 3 },
+      { title: 'Rockin’ Around the Christmas Tree', artist: 'Brenda Lee', category: 'Awarding & Party', segment: 'Life of the Party Dance-Off', synthIdx: 0 },
+      { title: 'Jingle Bell Rock', artist: 'Bobby Helms', category: 'Awarding & Party', segment: 'Best Dressed Runway', synthIdx: 0 },
+      { title: 'Underneath the Tree', artist: 'Kelly Clarkson', category: 'Awarding & Party', segment: 'Mr. & Ms. Consuelo Walk', synthIdx: 3 },
+      { title: 'Auld Lang Syne', artist: 'Robert Burns (New Year Anthem)', category: 'New Year 2027', segment: 'Welcoming 2027 Fireworks', synthIdx: 2 },
+      { title: 'Happy New Year', artist: 'ABBA', category: 'New Year 2027', segment: 'Midnight Fellowship', synthIdx: 2 },
+      { title: 'Celebration', artist: 'Kool & The Gang', category: 'New Year 2027', segment: 'Winners Encore', synthIdx: 3 },
+      { title: 'Firework', artist: 'Katy Perry (Holiday Remix)', category: 'New Year 2027', segment: 'Grand Fireworks Finale', synthIdx: 1 },
+      { title: 'Bagong Taon ay Magbagong-Buhay', artist: 'Traditional Filipino New Year Song', category: 'New Year 2027', segment: 'Closing Community Circle', synthIdx: 1 }
+    ];
+
+    function renderPartyPlaylist() {
+      const tbody = document.getElementById('partyPlaylistBody');
+      if (!tbody) return;
+      const q = (document.getElementById('songSearchInput')?.value || '').trim().toLowerCase();
+      const cat = document.getElementById('songCategoryFilter')?.value || 'ALL';
+
+      tbody.innerHTML = '';
+      let count = 0;
+
+      partySongsCatalog.forEach((song, idx) => {
+        if (cat !== 'ALL' && song.category !== cat) return;
+        if (q && !song.title.toLowerCase().includes(q) && !song.artist.toLowerCase().includes(q) && !song.segment.toLowerCase().includes(q)) return;
+        count++;
+
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-evergreenDark/70 transition';
+        tr.innerHTML = `
+          <td class="py-2.5 px-4 font-mono text-goldBright font-bold">${idx + 1}</td>
+          <td class="py-2.5 px-4 font-bold text-white">${song.title}</td>
+          <td class="py-2.5 px-4 text-cream/80">${song.artist}</td>
+          <td class="py-2.5 px-4"><span class="px-2 py-0.5 rounded-full bg-cranberry/80 text-white text-[11px] font-semibold">${song.segment}</span></td>
+          <td class="py-2.5 px-4 text-right whitespace-nowrap">
+            <button onclick="selectAndPlaySong(${song.synthIdx}); showToast('Playlist Track #${idx + 1}', 'Playing melody preview for ${song.title.replace(/'/g, "\\'")}');" class="px-2.5 py-1 rounded-lg bg-goldBright hover:bg-antiqueGold text-evergreenDark font-bold text-xs mr-1">
+              ▶ Play
+            </button>
+            <button onclick="speakText('Now playing track number ${idx + 1}: ${song.title.replace(/'/g, "\\'")}, for our ${song.segment} segment!');" class="px-2 py-1 rounded-lg bg-evergreenDark hover:bg-cranberry text-cream border border-antiqueGold/40 text-xs">
+              🎙️
+            </button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      if (count === 0) {
+        tbody.innerHTML = `<tr><td colspan="5" class="py-6 text-center text-cream/70 italic">No party songs matched "${q}".</td></tr>`;
+      }
+    }
+
+    // =========================================================================
+    // 8C. 100 ORIGINAL CASA CONSUELO DORM CHRISTMAS GAMES + PAY-FIRST + PDF RECEIPT
+    // =========================================================================
+    const casaConsuelo100Games = [
+      // 1-17: North Pole Door Wars
+      { id: 1, title: 'North Pole Express Door Dash', category: 'North Pole Door Wars', fee: 25, players: '2–4 per room', prize: 'Best Door Bonus Points', mechanics: 'Race to decorate a mini cardboard dorm door with tinsel, paper stars, and candy canes in 60 seconds.' },
+      { id: 2, title: 'Consuelo Wreath Ring Toss', category: 'North Pole Door Wars', fee: 20, players: '1–2 Dormers', prize: 'Holiday Candy Jar', mechanics: 'Toss glowing Christmas wreaths onto reindeer antlers mounted on the Casa Consuelo lobby door.' },
+      { id: 3, title: 'Secret Roommate Santa Clue Hunt', category: 'North Pole Door Wars', fee: 30, players: 'Individual', prize: '₱100 Dorm Load', mechanics: 'Decode 5 rhyming riddles hidden behind decorated North Pole Express dorm doors.' },
+      { id: 4, title: 'Midnight Curfew Silent Bells', category: 'North Pole Door Wars', fee: 25, players: '4 Dormers', prize: 'Golden Bell Pin', mechanics: 'Carry a tray of jingle bells down the dorm hallway without making a single sound past the Dorm Guard.' },
+      { id: 5, title: 'Snowflake Keyhole Archery', category: 'North Pole Door Wars', fee: 20, players: '1 Dormer', prize: 'Hot Choco Voucher', mechanics: 'Launch foam candy-cane darts through hanging paper snowflakes.' },
+      { id: 6, title: 'Santa’s Lost Room Key', category: 'North Pole Door Wars', fee: 25, players: '3–5 Dormers', prize: 'Snack Basket', mechanics: 'Fish out the golden Casa Consuelo room key from a bowl of chilled cotton snowballs using chopsticks.' },
+      { id: 7, title: 'chimney Gift Drop', category: 'North Pole Door Wars', fee: 20, players: '1–2 Dormers', prize: 'Mini Plushie', mechanics: 'Drop wrapped mini gift boxes from a dorm bunk height into Santa’s chimney target below.' },
+      { id: 8, title: 'Paper Star Origami Relay', category: 'North Pole Door Wars', fee: 30, players: 'Teams of 4', prize: 'Gold Star Trophy', mechanics: 'Fold 5 classic 7-point Casa Consuelo Christmas stars faster than the opposing wing.' },
+      { id: 9, title: 'Gingerbread Doorstep Stack', category: 'North Pole Door Wars', fee: 25, players: '2 Dormers', prize: 'Cookie Tin', mechanics: 'Stack biscuit blocks into a tall Casa Consuelo dormitory tower before the carol stops.' },
+      { id: 10, title: 'Mistletoe Doorway Freeze', category: 'North Pole Door Wars', fee: 20, players: '6–10 Dormers', prize: 'Party Photobooth Print', mechanics: 'Dance past the archway while music plays; freeze in a festive statue pose when the DJ pauses!' },
+      { id: 11, title: 'Reindeer Antler Hoop', category: 'North Pole Door Wars', fee: 20, players: 'Pairs', prize: 'Candy Cane Pack', mechanics: 'One dormer wears inflatable reindeer antlers while their partner tosses gold rings from 6 feet away.' },
+      { id: 12, title: 'Elves’ Laundry Line', category: 'North Pole Door Wars', fee: 25, players: '2–3 Dormers', prize: 'Laundry Token Bundle', mechanics: 'Pin 12 Santa socks onto a dorm clothesline using only one hand in 45 seconds.' },
+      { id: 13, title: 'Frosty’s Doorknob Balance', category: 'North Pole Door Wars', fee: 20, players: '1 Dormer', prize: 'Sticker Pack', mechanics: 'Balance three wooden snowmen on a swinging ribbon without letting them tumble.' },
+      { id: 14, title: 'Christmas Card Speed Delivery', category: 'North Pole Door Wars', fee: 30, players: 'Teams of 3', prize: 'Pizza Slice Pass', mechanics: 'Sort and deliver 15 addressed holiday cards to the correct Season 17 finalist mailboxes.' },
+      { id: 15, title: 'Tinsel Garland Wrap-Up', category: 'North Pole Door Wars', fee: 25, players: 'Pairs', prize: 'Sparkler Pack', mechanics: 'Wrap your roommate from shoulders to knees like a walking Christmas tree using green garland and bows.' },
+      { id: 16, title: 'Candyland Hallway Hopscotch', category: 'North Pole Door Wars', fee: 20, players: '1–4 Dormers', prize: 'Choco Coins', mechanics: 'Complete the peppermint hopscotch grid while balancing a Christmas ornament on a spoon.' },
+      { id: 17, title: 'North Pole Express Ticket Punch', category: 'North Pole Door Wars', fee: 25, players: '1 Dormer', prize: 'Golden Ticket Badge', mechanics: 'Hole-punch exact star patterns onto golden train tickets within 30 seconds.' },
+
+      // 18-34: Holiday Spirit & Feast
+      { id: 18, title: 'Gin Galaxy Star Pong', category: 'Holiday Spirit & Feast', fee: 35, players: '2–4 Dormers (18+ / Iced Tea)', prize: 'VIP Drink Token', mechanics: 'Bounce star-stamped ping pong balls into Lemon Iced Tea or Blue-Tag mocktail cups.' },
+      { id: 19, title: 'Lemon Iced Tea Blind Taste', category: 'Holiday Spirit & Feast', fee: 25, players: '2 Dormers', prize: 'Large Pitcher Pass', mechanics: 'Blindfolded dormers identify 5 secret holiday citrus & herb infusions.' },
+      { id: 20, title: 'Tequila Sunrise Color Layer', category: 'Holiday Spirit & Feast', fee: 35, players: '1–2 Dormers', prize: 'Bartender Apron', mechanics: 'Pour grenadine and citrus juice over ice to create the cleanest sunrise gradient.' },
+      { id: 21, title: 'Blue Tag Bartender Memory', category: 'Holiday Spirit & Feast', fee: 30, players: '1 Dormer', prize: 'Free Beverage Pass', mechanics: 'Memorize 8 dormer drink orders (Gin Galaxy, Sunrise, Zombie, Iced Tea) and serve them accurately.' },
+      { id: 22, title: 'Noche Buena Ham & Cheese Stack', category: 'Holiday Spirit & Feast', fee: 30, players: 'Pairs', prize: 'Noche Buena Platter', mechanics: 'Build the tallest edible festive cracker sandwich using only toothpicks.' },
+      { id: 23, title: 'Calamansi & Spoon Carol Race', category: 'Holiday Spirit & Feast', fee: 20, players: '4 Dormers', prize: 'Fruit Basket', mechanics: 'Relay across the dining hall carrying a calamansi on a spoon while humming Jingle Bells.' },
+      { id: 24, title: 'Marshmallow Snowman Chopsticks', category: 'Holiday Spirit & Feast', fee: 20, players: '2 Dormers', prize: 'Hot Cocoa Kit', mechanics: 'Transfer 15 mini marshmallows into a mug using wooden chopsticks in 40 seconds.' },
+      { id: 25, title: 'Queso de Bola Roll', category: 'Holiday Spirit & Feast', fee: 30, players: '1–3 Dormers', prize: 'Cheese & Crackers Box', mechanics: 'Roll a red-wrapped sphere down the table lane to land inside the golden target zone.' },
+      { id: 26, title: 'Candy Cane Hook-A-Cup', category: 'Holiday Spirit & Feast', fee: 20, players: '1 Dormer', prize: 'Peppermint Jar', mechanics: 'Use a giant candy cane held in your mouth to hook and lift 5 red holiday cups.' },
+      { id: 27, title: 'Cherry Garnish Bullseye', category: 'Holiday Spirit & Feast', fee: 25, players: '1–2 Dormers', prize: 'Mocktail Voucher', mechanics: 'Toss maraschino cherries into wide-rim coupe glasses from 5 feet away.' },
+      { id: 28, title: 'Puto Bumbong Speed Roll', category: 'Holiday Spirit & Feast', fee: 25, players: 'Pairs', prize: 'Kakanin Treat Box', mechanics: 'Roll purple clay cylinders wrapped in banana leaves into neat bundles.' },
+      { id: 29, title: 'Gingerbread Face Cookie Slide', category: 'Holiday Spirit & Feast', fee: 20, players: '2–4 Dormers', prize: 'Cookie Pack', mechanics: 'Move a cookie from your forehead into your mouth using only facial expressions—no hands!' },
+      { id: 30, title: 'Holiday Spice Sniff Challenge', category: 'Holiday Spirit & Feast', fee: 25, players: '1 Dormer', prize: 'Scented Candle', mechanics: 'Identify cinnamon, nutmeg, rosemary, orange peel, clove, and peppermint while blindfolded.' },
+      { id: 31, title: 'Cupcake Frosting Tree', category: 'Holiday Spirit & Feast', fee: 35, players: '1–2 Dormers', prize: 'Bakery Box', mechanics: 'Pipe green buttercream and star sprinkles onto cupcakes to craft a miniature Christmas tree.' },
+      { id: 32, title: 'Bibingka Flip Challenge', category: 'Holiday Spirit & Feast', fee: 25, players: '2 Dormers', prize: 'Merenda Pass', mechanics: 'Flip felt bibingka pancakes in a skillet 10 times cleanly without dropping.' },
+      { id: 33, title: 'Sparkling Cider Tower Pour', category: 'Holiday Spirit & Feast', fee: 40, players: 'Teams of 3', prize: 'VIP Table Upgrade', mechanics: 'Pour sparkling apple cider into a 3-tier cup pyramid evenly without overflowing.' },
+      { id: 34, title: 'Feast Trivia: Dorm Favorites', category: 'Holiday Spirit & Feast', fee: 20, players: '2–6 Dormers', prize: 'Dessert Pass', mechanics: 'Answer rapid-fire trivia about Casa Consuelo midnight snacks and holiday feasts.' },
+
+      // 35-51: Voices of Consuelo Music
+      { id: 35, title: 'Voices of Consuelo Pitch Perfect', category: 'Voices of Consuelo', fee: 30, players: '1–2 Dormers', prize: 'Choir Solo Spotlight', mechanics: 'Hold a festive high note on "Gloria" for as long as possible without breaking pitch.' },
+      { id: 36, title: 'OPM Christmas Lyric Finish', category: 'Voices of Consuelo', fee: 25, players: '2–4 Dormers', prize: 'Music Store Voucher', mechanics: 'When Jose Mari Chan’s track mutes, sing the next 8 words word-for-word!' },
+      { id: 37, title: '3-Second Carol Intro Quiz', category: 'Voices of Consuelo', fee: 20, players: '2–5 Dormers', prize: 'Headphone Case', mechanics: 'Buzz in after hearing just the first 3 notes of classic Christmas and New Year songs.' },
+      { id: 38, title: 'Hum That Holiday Tune', category: 'Voices of Consuelo', fee: 25, players: 'Pairs', prize: 'Duet Trophy', mechanics: 'Hum a Christmas carol with a marshmallow in your mouth while your partner guesses.' },
+      { id: 39, title: 'Sleigh Bell Rhythm Beatbox', category: 'Voices of Consuelo', fee: 25, players: '1–3 Dormers', prize: 'Percussion Shaker', mechanics: 'Repeat increasingly complex sleigh-bell rhythm patterns played by the Class Musician finalists.' },
+      { id: 40, title: 'Acapella Carol Mashup', category: 'Voices of Consuelo', fee: 35, players: 'Teams of 4', prize: 'Serenade Champion Ribbon', mechanics: 'Blend two Christmas songs together in 60 seconds with live beatboxing.' },
+      { id: 41, title: 'Reverse Carol Audio Guess', category: 'Voices of Consuelo', fee: 20, players: '1–2 Dormers', prize: 'Spotify Gift Code', mechanics: 'Identify famous holiday songs played backwards by the audio booth.' },
+      { id: 42, title: 'Silent Disco Carol Switch', category: 'Voices of Consuelo', fee: 30, players: '4–8 Dormers', prize: 'Glow Necklace', mechanics: 'Dance to your assigned carol channel while keeping beat with the room.' },
+      { id: 43, title: 'Falala Tongue Twister', category: 'Voices of Consuelo', fee: 20, players: '1 Dormer', prize: 'Mint Candy Box', mechanics: 'Sing Deck the Halls replacing every vowel with "O" or "E" without laughing.' },
+      { id: 44, title: 'December 7 Practice Night Choir', category: 'Voices of Consuelo', fee: 25, players: '3–6 Dormers', prize: 'Choir Pin', mechanics: 'Harmonize a 3-part chord with the Voices of Consuelo vocal coaches.' },
+      { id: 45, title: 'Christmas Karaoke High Score', category: 'Voices of Consuelo', fee: 35, players: '1–2 Dormers', prize: 'Golden Mic Keychain', mechanics: 'Score 95+ on the party karaoke machine singing All I Want for Christmas Is You.' },
+      { id: 46, title: 'Air Guitar Carol Shred', category: 'Voices of Consuelo', fee: 25, players: '1–3 Dormers', prize: 'Rockstar Shades', mechanics: 'Perform the most dramatic air-guitar solo during the rock version of Jingle Bell Rock.' },
+      { id: 47, title: 'Emoji Christmas Song Decoder', category: 'Voices of Consuelo', fee: 20, players: '1–4 Dormers', prize: 'Notebook Set', mechanics: 'Decode 12 Christmas and New Year song titles written purely in holiday emojis.' },
+      { id: 48, title: 'Bells & Chimes Melody Match', category: 'Voices of Consuelo', fee: 25, players: '2 Dormers', prize: 'Mini Handbell', mechanics: 'Play the chorus of Joy to the World using color-coded desk bells.' },
+      { id: 49, title: '12 Days of Consuelo Memory Sing', category: 'Voices of Consuelo', fee: 30, players: '6–12 Dormers', prize: 'Group Treat Box', mechanics: 'Sing a dorm-themed 12 Days of Christmas round-robin without forgetting a single verse.' },
+      { id: 50, title: 'Lip Sync Battle: Holiday Divas', category: 'Voices of Consuelo', fee: 35, players: '2 Dormers', prize: 'Spotlight Crown', mechanics: 'Lip-sync dramatic holiday ballads with props from the retro yearbook trunk.' },
+      { id: 51, title: 'New Year Countdown Tempo Tap', category: 'Voices of Consuelo', fee: 20, players: '1 Dormer', prize: '2027 Wristband', mechanics: 'Tap a steady 10-second countdown blindfolded and stop right at 0.00 seconds!' },
+
+      // 52-68: Season 17 Superlatives
+      { id: 52, title: 'Mr. & Ms. Consuelo Runway Walk', category: 'Season 17 Superlatives', fee: 35, players: '1–2 Dormers', prize: 'Sash & Tiara Photo', mechanics: 'Strut down the red carpet with a holiday prop and deliver a 10-second Season 17 advocacy speech.' },
+      { id: 53, title: 'Class Genius Lightning Quiz', category: 'Season 17 Superlatives', fee: 30, players: '1–3 Dormers', prize: 'Bookstore Voucher', mechanics: 'Answer 10 rapid-fire brainteasers inspired by the 6 Class Genius finalists.' },
+      { id: 54, title: 'Best Dressed 60-Second Styling', category: 'Season 17 Superlatives', fee: 35, players: 'Pairs', prize: 'Fashion Scarf', mechanics: 'Style your partner using retro yearbook scarves, hats, and holiday brooches in 1 minute.' },
+      { id: 55, title: 'Resident Comedian Try-Not-To-Laugh', category: 'Season 17 Superlatives', fee: 25, players: '2 Dormers', prize: 'Comedy Mask Pin', mechanics: 'Deliver dad jokes and dorm puns across from an opponent; first to smile loses!' },
+      { id: 56, title: 'Cutest Couple Tandem Tie', category: 'Season 17 Superlatives', fee: 30, players: 'Pairs', prize: 'Couple Coffee Pass', mechanics: 'Wrap a holiday gift box together using only one hand each.' },
+      { id: 57, title: 'Best Hair Wind-Machine Pose', category: 'Season 17 Superlatives', fee: 25, players: '1 Dormer', prize: 'Salon Care Kit', mechanics: 'Strike 5 magazine-cover poses in front of the fan without blinking.' },
+      { id: 58, title: 'Most Likely to Be Famous Autograph', category: 'Season 17 Superlatives', fee: 20, players: '1 Dormer', prize: 'VIP Star Badge', mechanics: 'Sign 20 fan postcards with a custom celebrity signature in 30 seconds.' },
+      { id: 59, title: 'Life of the Party Hype Meter', category: 'Season 17 Superlatives', fee: 30, players: '1–4 Dormers', prize: 'Party Popper Bundle', mechanics: 'Get the crowd cheering loudest on the decibel meter in 15 seconds!' },
+      { id: 60, title: 'Personality Plus Compliment Chain', category: 'Season 17 Superlatives', fee: 20, players: '4–6 Dormers', prize: 'Virtue Ribbon', mechanics: 'Give genuine, creative compliments to every player in the circle without repeating adjectives.' },
+      { id: 61, title: 'Retro Yearbook Pose Freeze', category: 'Season 17 Superlatives', fee: 25, players: '2–4 Dormers', prize: 'Polaroid Print', mechanics: 'Recreate the exact 3x3 Classbook Retro Yearbook grid poses in 20 seconds.' },
+      { id: 62, title: 'Superlative Who-Said-It Trivia', category: 'Season 17 Superlatives', fee: 20, players: '2–5 Dormers', prize: 'Sticker Sheet', mechanics: 'Match funny dorm quotes to the Season 17 finalist who said them.' },
+      { id: 63, title: 'Growing in Goodness Virtue Charades', category: 'Season 17 Superlatives', fee: 25, players: 'Teams of 3', prize: 'Kindness Token', mechanics: 'Act out virtues and good deeds around Casa Consuelo without speaking.' },
+      { id: 64, title: 'Paparazzi Red Carpet Dodge', category: 'Season 17 Superlatives', fee: 25, players: '1–2 Dormers', prize: 'Sunglasses', mechanics: 'Walk the runway while dodging soft foam flashbulbs and striking poses.' },
+      { id: 65, title: 'Most Athletic Plank & Carol', category: 'Season 17 Superlatives', fee: 30, players: '2–4 Dormers', prize: 'Sports Towel', mechanics: 'Hold a forearm plank while reciting the entire Season 17 finalist roster.' },
+      { id: 66, title: 'Golden Envelope Speed Sort', category: 'Season 17 Superlatives', fee: 20, players: '1 Dormer', prize: 'Gold Pen', mechanics: 'Arrange all 12 Superlative award envelopes in alphabetical order in 25 seconds.' },
+      { id: 67, title: 'Dorm Celebrity Pictionary', category: 'Season 17 Superlatives', fee: 25, players: 'Teams of 3', prize: 'Sketchpad', mechanics: 'Draw clues representing a Season 17 nominee in 45 seconds.' },
+      { id: 68, title: 'Season 17 Trophy Balance Walk', category: 'Season 17 Superlatives', fee: 25, players: '1 Dormer', prize: 'Mini Gold Cup', mechanics: 'Walk 15 meters balancing a plastic trophy upside down on your palm.' },
+
+      // 69-85: Dorm Hallway & Court
+      { id: 69, title: 'Consuelo Court Santa Free-Throw', category: 'Dorm Hallway & Court', fee: 30, players: '1–2 Dormers', prize: 'Basketball Keychain', mechanics: 'Sink 3 free throws wearing oversized Santa mittens at the Casa Consuelo Basketball Court.' },
+      { id: 70, title: 'Reindeer Three-Legged Sprint', category: 'Dorm Hallway & Court', fee: 25, players: 'Pairs', prize: 'Twin Mugs', mechanics: 'Race down the basketball court with ankles tied by a red holiday ribbon.' },
+      { id: 71, title: 'Snowball Dodgeball Blitz', category: 'Dorm Hallway & Court', fee: 35, players: 'Teams of 5', prize: 'Court Champions Banner', mechanics: 'Fast-paced plush snowball dodgeball on the half-court.' },
+      { id: 72, title: 'Sleigh Pull Tug-of-War', category: 'Dorm Hallway & Court', fee: 30, players: 'Teams of 6', prize: 'Team Snack Crate', mechanics: 'North Wing vs. South Wing holiday tug-of-war showdown.' },
+      { id: 73, title: 'Half-Court Elf Hail Mary', category: 'Dorm Hallway & Court', fee: 25, players: '1 Dormer', prize: '₱150 Dorm Credit', mechanics: 'One shot from half-court to win instant holiday bragging rights!' },
+      { id: 74, title: 'Dribble Around the Christmas Trees', category: 'Dorm Hallway & Court', fee: 25, players: '1–2 Dormers', prize: 'Sports Bottle', mechanics: 'Weave a basketball through 6 cone Christmas trees without knocking over a single ornament.' },
+      { id: 75, title: 'Candy Cane Relay Baton', category: 'Dorm Hallway & Court', fee: 25, players: 'Teams of 4', prize: 'Energy Drink Pack', mechanics: '4x25m court relay passing a giant inflatable candy cane.' },
+      { id: 76, title: 'Penguin Waddle Balloon Race', category: 'Dorm Hallway & Court', fee: 20, players: '3–6 Dormers', prize: 'Plush Keyring', mechanics: 'Waddle across the court holding a red balloon between your knees.' },
+      { id: 77, title: 'Human Christmas Tree Pyramid', category: 'Dorm Hallway & Court', fee: 30, players: 'Teams of 6', prize: 'Group Photo Frame', mechanics: 'Form a safe, creative human Christmas tree formation with a star topper.' },
+      { id: 78, title: 'Santa Sack Hop', category: 'Dorm Hallway & Court', fee: 25, players: '4 Dormers', prize: 'Canvas Tote Bag', mechanics: 'Classic burlap Santa sack hop race across the court baseline.' },
+      { id: 79, title: 'Ornament Bowling Strike', category: 'Dorm Hallway & Court', fee: 25, players: '1–2 Dormers', prize: 'Bowling Pin Trophy', mechanics: 'Bowl a red rubber ball to knock down 10 tinsel-wrapped water bottle pins.' },
+      { id: 80, title: 'Hula Hoop Chimney Pass', category: 'Dorm Hallway & Court', fee: 25, players: 'Teams of 6', prize: 'Team Candy Bag', mechanics: 'Pass a ribbon-wrapped hula hoop down a hand-holding line of dormers.' },
+      { id: 81, title: 'Court Line Musical Chairs', category: 'Dorm Hallway & Court', fee: 25, players: '8–12 Dormers', prize: 'Cushion Pillow', mechanics: 'High-energy musical chairs played to upbeat Christmas remixes.' },
+      { id: 82, title: 'Snowman Bowling Ball Roll', category: 'Dorm Hallway & Court', fee: 20, players: 'Pairs', prize: 'Snowman Socks', mechanics: 'Roll an exercise ball using only your foreheads across the court.' },
+      { id: 83, title: 'Elf Shoe Kick Target', category: 'Dorm Hallway & Court', fee: 20, players: '1–3 Dormers', prize: 'Slipper Voucher', mechanics: 'Flick a soft Santa slipper off your foot into giant gift-box targets.' },
+      { id: 84, title: 'Flashlight Star Tag', category: 'Dorm Hallway & Court', fee: 30, players: '6–10 Dormers', prize: 'LED Mini Torch', mechanics: 'Evening court tag where players freeze inside illuminated star zones.' },
+      { id: 85, title: 'Dormitory Scavenger Sprint', category: 'Dorm Hallway & Court', fee: 35, players: 'Teams of 3', prize: 'Grand Raffle Ticket', mechanics: 'Collect 7 festive items from judges stationed around the court perimeter.' },
+
+      // 86-100: Midnight Countdown 2027
+      { id: 86, title: 'Lusis Sparkler Safe Relay', category: 'Midnight Countdown', fee: 30, players: 'Pairs', prize: 'Jumbo Lusis Pack', mechanics: 'Transfer glowing LED lusis wands cleanly from station to station.' },
+      { id: 87, title: '2027 Resolution Time Capsule', category: 'Midnight Countdown', fee: 20, players: '1 Dormer', prize: 'Wax-Sealed Envelope', mechanics: 'Write your 2027 dorm goal and seal it in the Casa Consuelo Season 17 chest.' },
+      { id: 88, title: 'Fireworks Color Sequence Memory', category: 'Midnight Countdown', fee: 25, players: '1–2 Dormers', prize: 'Glow Glasses', mechanics: 'Repeat the flashing red-gold-green fireworks pattern in exact order.' },
+      { id: 89, title: '12 Grapes Midnight Luck Toss', category: 'Midnight Countdown', fee: 25, players: '1–2 Dormers', prize: 'Lucky Fruit Cup', mechanics: 'Toss and catch 12 purple grape plush balls into a New Year goblet.' },
+      { id: 90, title: 'Auld Lang Syne Circle Trivia', category: 'Midnight Countdown', fee: 20, players: '2–6 Dormers', prize: '2027 Calendar', mechanics: 'Answer trivia about Casa Consuelo memories from 2026.' },
+      { id: 91, title: 'Confetti Cannon Cup Catch', category: 'Midnight Countdown', fee: 25, players: '2 Dormers', prize: 'Party Horn Pack', mechanics: 'Catch falling gold star confetti in a paper cup within 20 seconds.' },
+      { id: 92, title: 'Polka Dot Prosperity Hunt', category: 'Midnight Countdown', fee: 20, players: '1–4 Dormers', prize: 'Lucky Coin Pouch', mechanics: 'Find 10 hidden polka-dot tokens around the lounge.' },
+      { id: 93, title: 'Countdown Balloon Pop Dare', category: 'Midnight Countdown', fee: 30, players: '2–4 Dormers', prize: 'Mystery Gift Box', mechanics: 'Pop numbered balloons from 10 down to 1 and complete the fun dorm dare inside!' },
+      { id: 94, title: 'Golden Clock Hands Puzzle', category: 'Midnight Countdown', fee: 25, players: '1–2 Dormers', prize: 'Desk Clock', mechanics: 'Assemble the giant 12-piece clock puzzle pointing right to midnight.' },
+      { id: 95, title: 'Wish Lantern Origami Fold', category: 'Midnight Countdown', fee: 25, players: '1 Dormer', prize: 'LED Lantern', mechanics: 'Craft a paper wishing lantern inscribed with your prayer for Casa Consuelo.' },
+      { id: 96, title: '2027 Lucky Spin Wheel', category: 'Midnight Countdown', fee: 35, players: '1 Dormer', prize: 'Instant Wheel Prize', mechanics: 'Spin the Season 17 Holiday Wheel for bonus raffle entries and dorm treats.' },
+      { id: 97, title: 'Sparkling Toast Cup Stack', category: 'Midnight Countdown', fee: 25, players: '1–2 Dormers', prize: 'Party Glasses', mechanics: 'Build and unstack a 15-cup pyramid in under 18 seconds.' },
+      { id: 98, title: 'Midnight Starlight Limbo', category: 'Midnight Countdown', fee: 25, players: '4–10 Dormers', prize: 'Limbo Champion Medal', mechanics: 'Limbo underneath a glowing garland bar as the music speeds up.' },
+      { id: 99, title: 'Season 17 Memory Bingo', category: 'Midnight Countdown', fee: 30, players: 'All Dormers', prize: 'Grand Noche Buena Basket', mechanics: 'Complete a 5-in-a-row bingo card filled with Casa Consuelo 2026 milestones.' },
+      { id: 100, title: 'Casa Consuelo Grand Finale Boss Game', category: 'Midnight Countdown', fee: 50, players: '1–4 Dormers', prize: 'Season 17 Grand Champion Trophy', mechanics: 'The ultimate 3-stage Casa Consuelo triathlon combining trivia, star toss, and carol finish!' }
+    ];
+
+    let unlockedGameIds = new Set();
+    let activeCheckoutTarget = null; // game object or 'VIP_ALL_100'
+    let lastGeneratedReceipt = null;
+    let currentArenaGame = null;
+    let arenaMatchInterval = null;
+    let arenaRivalInterval = null;
+    let arenaPlayerPts = 0;
+    let arenaRivalPts = 0;
+    let arenaTimeRemaining = 15;
+    let arenaMatchActive = false;
+
+    const season17Rivals = [
+      'Cholo Pangilinan', 'Mikhaella Q. Ocampo', 'Clyde Joseph T. Dela Cruz',
+      'David V. Leviste', 'Pearl Jasmine Q. Obidos', 'Ashley Nicole P. Francisco',
+      'Jerson John A. Salang', 'Christine Mojica', 'Arthur Casimiro M. Mapaye',
+      'Regio Noel P. De Vera', 'Amber Gabrielle Benicarlo', 'Euri G. Espino'
+    ];
+
+    const dormChristmasTriviaBank = [
+      { q: 'What is the official theme of Casa Consuelo Christmas Party 2026?', opts: ['Growing in Goodness', 'Winter Wonderland', 'Starry Midnight', 'Golden Bells'], ans: 0 },
+      { q: 'What color tag is required for 18+ dormies at That Holiday Spirit bar?', opts: ['Red Tag', 'Gold Tag', 'Blue Tag', 'Green Tag'], ans: 2 },
+      { q: 'Which Season 17 event is a Christmas Serenade for a Cause?', opts: ['Voices of Consuelo', 'North Pole Express', 'Retro Yearbook', 'Holiday Spirit'], ans: 0 },
+      { q: 'Where was the Season 17 Retro Yearbook Photoshoot held?', opts: ['Main Dining Hall', 'Casa Consuelo Basketball Court', 'North Wing Lobby', 'Rooftop Deck'], ans: 1 },
+      { q: 'Which non-alcoholic drink is featured on That Holiday Spirit menu?', opts: ['Mango Shake', 'Hot Chocolate', 'Lemon Iced Tea', 'Calamansi Juice'], ans: 2 },
+      { q: 'What is the door decorating competition called at Casa Consuelo?', opts: ['Santa’s Workshop', 'North Pole Express Door Decorating', 'Tinsel Wars', 'Holly Door Contest'], ans: 1 },
+      { q: 'Who sings the iconic OPM Christmas song "Christmas in Our Hearts"?', opts: ['Gary Valenciano', 'Jose Mari Chan', 'Ryan Cayabyab', 'Ariel Rivera'], ans: 1 },
+      { q: 'Which classic New Year song is traditionally sung at midnight?', opts: ['Deck the Halls', 'Auld Lang Syne', 'Jingle Bell Rock', 'Silent Night'], ans: 1 },
+      { q: 'What season is Casa Consuelo celebrating on December 11, 2026?', opts: ['Season 15', 'Season 16', 'Season 17', 'Season 18'], ans: 2 },
+      { q: 'Which cocktail on the menu features a blue-tag requirement?', opts: ['Gin Galaxy', 'Apple Cider', 'Ginger Ale', 'Iced Matcha'], ans: 0 }
+    ];
+
+    function getFeeBreakdown(baseAmount) {
+      const base = Number(baseAmount);
+      const dormFee = 5.00;
+      const gatewayFee = Math.round(base * 0.025 * 100) / 100;
+      const total = Math.round((base + dormFee + gatewayFee) * 100) / 100;
+      return { base, dormFee, gatewayFee, total };
+    }
+
+    function renderGamesGrid() {
+      const container = document.getElementById('gamesGridContainer');
+      if (!container) return;
+      const q = (document.getElementById('gameSearchInput')?.value || '').trim().toLowerCase();
+      const cat = document.getElementById('gameCategoryFilter')?.value || 'ALL';
+      const status = document.getElementById('gameStatusFilter')?.value || 'ALL';
+
+      document.getElementById('unlockedGamesCount').textContent = unlockedGameIds.size;
+      container.innerHTML = '';
+      let shown = 0;
+
+      casaConsuelo100Games.forEach(game => {
+        const isUnlocked = unlockedGameIds.has(game.id);
+        if (cat !== 'ALL' && game.category !== cat) return;
+        if (status === 'UNLOCKED' && !isUnlocked) return;
+        if (status === 'LOCKED' && isUnlocked) return;
+        if (q && !game.title.toLowerCase().includes(q) && !game.category.toLowerCase().includes(q) && !game.mechanics.toLowerCase().includes(q) && !String(game.id).includes(q)) return;
+
+        shown++;
+        const fees = getFeeBreakdown(game.fee);
+
+        const card = document.createElement('div');
+        card.className = `rounded-2xl p-4 border-2 transition flex flex-col justify-between ${
+          isUnlocked
+            ? 'bg-emerald-50/90 border-evergreen shadow-md'
+            : 'bg-white border-antiqueGold hover:border-cranberry shadow-sm'
+        }`;
+
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-evergreen text-goldBright font-mono text-[11px] font-bold">GAME #${game.id}</span>
+              <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full ${
+                isUnlocked ? 'bg-evergreen text-white' : 'bg-cranberry/15 text-cranberry'
+              }">
+                ${isUnlocked ? '✅ Paid & Unlocked' : `₱${fees.total.toFixed(2)} w/ Fee`}
+              </span>
+            </div>
+            <h4 class="font-serifDisplay font-bold text-base text-evergreen leading-snug">${game.title}</h4>
+            <p class="text-[11px] font-semibold text-cranberry mt-0.5">${game.category}</p>
+            <p class="text-xs text-evergreen/80 mt-2 leading-relaxed line-clamp-3">${game.mechanics}</p>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-antiqueGold/40">
+            <div class="flex items-center justify-between text-[11px] text-evergreen/75 mb-2">
+              <span>Ticket: <strong>₱${fees.base.toFixed(2)}</strong> + ₱${(fees.dormFee + fees.gatewayFee).toFixed(2)} fee</span>
+              <span>🎁 ${game.prize}</span>
+            </div>
+            ${
+              isUnlocked
+                ? `<button onclick="openPlayGameArena(${game.id})" class="w-full py-2 px-3 rounded-xl bg-evergreen hover:bg-evergreenDark text-goldBright font-bold text-xs shadow transition">
+                    🎮 Enter &amp; Play Game Now
+                  </button>`
+                : `<button onclick="openGamePaymentModal(${game.id})" class="w-full py-2 px-3 rounded-xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-xs shadow transition">
+                    💳 Pay ₱${fees.total.toFixed(2)} to Unlock + PDF Receipt
+                  </button>`
+            }
+          </div>
+        `;
+        container.appendChild(card);
+      });
+
+      if (shown === 0) {
+        container.innerHTML = `<div class="col-span-full py-10 text-center text-evergreen/70 italic">No Casa Consuelo games matched your filter.</div>`;
+      }
+    }
+
+    function openGamePaymentModal(gameIdOrVip) {
+      ensureAudioCtx();
+      playSFX('sleigh');
+      if (gameIdOrVip === 'VIP_ALL_100') {
+        activeCheckoutTarget = 'VIP_ALL_100';
+        document.getElementById('payGameTitle').textContent = '👑 Season 17 All-Access 100-Games VIP Pass';
+        document.getElementById('payGameSubtitle').textContent = 'Unlocks all 100 Casa Consuelo Christmas Party games with one official PDF receipt!';
+      } else {
+        const game = casaConsuelo100Games.find(g => g.id === gameIdOrVip);
+        if (!game) return;
+        activeCheckoutTarget = game;
+        document.getElementById('payGameTitle').textContent = `Game #${game.id}: ${game.title}`;
+        document.getElementById('payGameSubtitle').textContent = `${game.category} • Pay-First Admission Pass`;
+      }
+
+      recalculatePaymentBreakdown();
+      const modal = document.getElementById('gamePaymentModal');
+      activeDissolvingDialogs.delete('gamePaymentModal');
+      modal.classList.remove('hidden', 'dialog-firework-dissolve');
+    }
+
+    function recalculatePaymentBreakdown() {
+      const baseAmount = activeCheckoutTarget === 'VIP_ALL_100' ? 250 : (activeCheckoutTarget?.fee || 25);
+      const fees = getFeeBreakdown(baseAmount);
+      document.getElementById('feeBaseDisplay').textContent = `₱${fees.base.toFixed(2)}`;
+      document.getElementById('feeDormDisplay').textContent = `₱${fees.dormFee.toFixed(2)}`;
+      document.getElementById('feeGatewayDisplay').textContent = `₱${fees.gatewayFee.toFixed(2)}`;
+      document.getElementById('feeTotalDisplay').textContent = `₱${fees.total.toFixed(2)}`;
+    }
+
+    function confirmGamePaymentAndGenerateReceipt() {
+      const payerName = document.getElementById('payerNameInput').value.trim();
+      const payerRoom = document.getElementById('payerRoomInput').value.trim();
+      const method = document.getElementById('paymentMethodSelect').value;
+
+      if (!payerName) {
+        showToast('Name Required', 'Please enter your Dormer Name before completing payment.');
+        document.getElementById('payerNameInput').focus();
+        return;
+      }
+
+      const isVip = activeCheckoutTarget === 'VIP_ALL_100';
+      const baseAmount = isVip ? 250 : activeCheckoutTarget.fee;
+      const fees = getFeeBreakdown(baseAmount);
+      const txNumber = `CC-2026-${Math.floor(100000 + Math.random() * 900000)}`;
+      const nowStr = new Date().toLocaleString('en-PH', {
+        month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit'
+      });
+
+      if (isVip) {
+        casaConsuelo100Games.forEach(g => unlockedGameIds.add(g.id));
+      } else {
+        unlockedGameIds.add(activeCheckoutTarget.id);
+      }
+
+      lastGeneratedReceipt = {
+        txNumber,
+        dateStr: nowStr,
+        payerName,
+        payerRoom: payerRoom || 'Casa Consuelo Dormitory',
+        method,
+        gameId: isVip ? 1 : activeCheckoutTarget.id,
+        gameLabel: isVip ? 'All 100 Casa Consuelo Christmas Games (Season 17 VIP Pass)' : `Game #${activeCheckoutTarget.id}: ${activeCheckoutTarget.title}`,
+        fees
+      };
+
+      document.getElementById('viewLastReceiptBtn').classList.remove('hidden');
+      renderGamesGrid();
+
+      // Dismiss payment modal with fireworks and open the Official PDF Receipt
+      dismissDialogWithFireworks('gamePaymentModal');
+      playSFX('fanfare');
+      launchGrandFinale();
+
+      setTimeout(() => {
+        populateAndShowReceiptModal(lastGeneratedReceipt);
+        speakText(`Payment confirmed for ${payerName}! Your official Casa Consuelo PDF receipt is ready.`);
+      }, 450);
+    }
+
+    function populateAndShowReceiptModal(rcpt) {
+      if (!rcpt) return;
+      document.getElementById('rcptNumber').textContent = rcpt.txNumber;
+      document.getElementById('rcptDate').textContent = rcpt.dateStr;
+      document.getElementById('rcptPayer').textContent = rcpt.payerName;
+      document.getElementById('rcptRoom').textContent = rcpt.payerRoom;
+      document.getElementById('rcptMethod').textContent = rcpt.method;
+      document.getElementById('rcptGameTitle').textContent = rcpt.gameLabel;
+      document.getElementById('rcptBase').textContent = `₱${rcpt.fees.base.toFixed(2)}`;
+      document.getElementById('rcptDormFee').textContent = `₱${rcpt.fees.dormFee.toFixed(2)}`;
+      document.getElementById('rcptTxFee').textContent = `₱${rcpt.fees.gatewayFee.toFixed(2)}`;
+      document.getElementById('rcptTotal').textContent = `₱${rcpt.fees.total.toFixed(2)}`;
+
+      const modal = document.getElementById('receiptPdfModal');
+      activeDissolvingDialogs.delete('receiptPdfModal');
+      modal.classList.remove('hidden', 'dialog-firework-dissolve');
+    }
+
+    function openLastReceiptModal() {
+      if (lastGeneratedReceipt) {
+        populateAndShowReceiptModal(lastGeneratedReceipt);
+      }
+    }
+
+    function downloadReceiptAsPDF() {
+      if (!lastGeneratedReceipt) return;
+      const r = lastGeneratedReceipt;
+      const printWin = window.open('', '_blank', 'width=680,height=820');
+      if (!printWin) {
+        showToast('Print / Save PDF', 'Please allow pop-ups or press Ctrl+P / Cmd+P to save your receipt as PDF.');
+        window.print();
+        return;
+      }
+
+      printWin.document.write(`
+        <!DOCTYPE html>
+        <html>
+        <head>
+          <title>Casa Consuelo Receipt - ${r.txNumber}</title>
+          <style>
+            body { font-family: Georgia, serif; background: #F7F3EA; color: #1B4332; padding: 32px; }
+            .box { max-width: 520px; margin: 0 auto; background: #FCF9F2; border: 3px dashed #D4A373; border-radius: 18px; padding: 28px; }
+            h1 { margin: 4px 0; font-size: 24px; text-align: center; }
+            .sub { text-align: center; color: #9B2226; font-style: italic; margin-bottom: 18px; }
+            .row { display: flex; justify-content: space-between; padding: 6px 0; font-size: 14px; border-bottom: 1px solid #EDE6D6; }
+            .total { display: flex; justify-content: space-between; padding-top: 12px; font-size: 18px; font-weight: bold; color: #9B2226; }
+            .badge { margin-top: 20px; text-align: center; background: #1B4332; color: #E9C46A; padding: 8px; border-radius: 999px; font-size: 12px; font-weight: bold; }
+          </style>
+        </head>
+        <body>
+          <div class="box">
+            <div style="text-align:center;font-size:11px;letter-spacing:2px;color:#9B2226;font-weight:bold;">OFFICIAL PDF RECEIPT COPY</div>
+            <h1>CASA CONSUELO DORMITORY</h1>
+            <div class="sub">Christmas Party 2026: Growing in Goodness (Season 17)</div>
+            <div class="row"><span>Receipt Number:</span><strong>${r.txNumber}</strong></div>
+            <div class="row"><span>Date & Time:</span><span>${r.dateStr}</span></div>
+            <div class="row"><span>Dormer Name:</span><strong>${r.payerName}</strong></div>
+            <div class="row"><span>Room / Wing:</span><span>${r.payerRoom}</span></div>
+            <div class="row"><span>Payment Channel:</span><span>${r.method}</span></div>
+            <div class="row"><span>Game Pass:</span><strong>${r.gameLabel}</strong></div>
+            <div class="row"><span>Base Game Ticket Fee:</span><span>PHP ${r.fees.base.toFixed(2)}</span></div>
+            <div class="row"><span>Dorm Event & Prize Pool Fee:</span><span>PHP ${r.fees.dormFee.toFixed(2)}</span></div>
+            <div class="row"><span>Embedded Transaction Fee (2.5%):</span><span>PHP ${r.fees.gatewayFee.toFixed(2)}</span></div>
+            <div class="total"><span>TOTAL PAID:</span><span>PHP ${r.fees.total.toFixed(2)}</span></div>
+            <div class="badge">PAID & VERIFIED — PRESENT AT SEASON 17 GAME BOOTHS</div>
+          </div>
+          <script>window.onload = function() { window.print(); };<\/script>
+        </body>
+        </html>
+      `);
+      printWin.document.close();
+      showToast('PDF Receipt Ready', 'Select "Save as PDF" in the print dialog to save your official copy!');
+    }
+
+    function playUnlockedGameFromReceipt() {
+      const targetId = lastGeneratedReceipt?.gameId || 1;
+      dismissDialogWithFireworks('receiptPdfModal');
+      setTimeout(() => openPlayGameArena(targetId), 350);
+    }
+
+    function openPlayGameArena(gameId) {
+      if (!unlockedGameIds.has(gameId)) {
+        openGamePaymentModal(gameId);
+        return;
+      }
+      const game = casaConsuelo100Games.find(g => g.id === gameId);
+      if (!game) return;
+      currentArenaGame = game;
+      stopArenaTimers();
+
+      const rival = season17Rivals[(game.id * 3) % season17Rivals.length];
+      document.getElementById('arenaBadge').textContent = `Paid Pass Verified • Game #${game.id} of 100`;
+      document.getElementById('arenaGameTitle').textContent = game.title;
+      document.getElementById('arenaGameCategory').textContent = game.category;
+      document.getElementById('arenaGameMechanics').textContent = game.mechanics;
+      document.getElementById('arenaPlayers').textContent = game.players;
+      document.getElementById('arenaPrize').textContent = game.prize;
+      document.getElementById('arenaPlayerScore').textContent = '0';
+      document.getElementById('arenaRivalScore').textContent = '0';
+      document.getElementById('arenaRivalName').textContent = `VS: ${rival.split(' ')[0].toUpperCase()}`;
+      document.getElementById('arenaTimerDisplay').textContent = '15s';
+      document.getElementById('arenaResultOutput').textContent = '';
+
+      document.getElementById('arenaInteractiveStage').innerHTML = `
+        <p class="text-xs uppercase tracking-widest text-goldBright font-bold mb-1">Opponent Ready: ${rival}</p>
+        <p class="font-serifEditorial italic text-lg text-white">
+          Beat <strong>${rival}</strong> before the 15-second timer runs out!
+        </p>
+        <button type="button" onclick="startLiveDormMatch()" class="mt-4 px-6 py-3 rounded-2xl bg-cranberry hover:bg-cranberryBright text-white font-bold text-base shadow-lg border-2 border-goldBright transition transform active:scale-95">
+          🎮 Start Live Match vs ${rival.split(' ')[0]}!
+        </button>
+      `;
+
+      const modal = document.getElementById('playGameArenaModal');
+      activeDissolvingDialogs.delete('playGameArenaModal');
+      modal.classList.remove('hidden', 'dialog-firework-dissolve');
+      playSFX('sleigh');
+    }
+
+    function stopArenaTimers() {
+      arenaMatchActive = false;
+      clearInterval(arenaMatchInterval);
+      clearInterval(arenaRivalInterval);
+    }
+
+    function closePlayGameArena() {
+      stopArenaTimers();
+      dismissDialogWithFireworks('playGameArenaModal');
+    }
+
+    function updateArenaScoresUI() {
+      document.getElementById('arenaPlayerScore').textContent = arenaPlayerPts;
+      document.getElementById('arenaRivalScore').textContent = arenaRivalPts;
+    }
+
+    function startLiveDormMatch() {
+      if (!currentArenaGame) return;
+      ensureAudioCtx();
+      stopArenaTimers();
+
+      arenaPlayerPts = 0;
+      arenaRivalPts = 0;
+      arenaTimeRemaining = 15;
+      arenaMatchActive = true;
+      updateArenaScoresUI();
+      document.getElementById('arenaTimerDisplay').textContent = '15s';
+      document.getElementById('arenaResultOutput').textContent = 'Match Live! Score faster than your rival!';
+      playSFX('sleigh');
+
+      const cat = currentArenaGame.category;
+      const stage = document.getElementById('arenaInteractiveStage');
+
+      // Select tailored interactive mini-game engine based on Casa Consuelo category
+      if (currentArenaGame.uniqueEngine) {
+        document.getElementById('arenaModeLabel').textContent = `UNIQUE #${currentArenaGame.id}`;
+        renderSeparated20GameEngine(stage, currentArenaGame);
+      } else if (cat === 'North Pole Door Wars') {
+        document.getElementById('arenaModeLabel').textContent = 'STAR & WREATH CATCH';
+        renderTargetCatchStage(stage, ['⭐', '🎄', '🔔', '🎁', '❄️']);
+      } else if (cat === 'Holiday Spirit & Feast') {
+        document.getElementById('arenaModeLabel').textContent = 'BAR & FEAST ORDER';
+        renderBartenderOrderStage(stage);
+      } else if (cat === 'Voices of Consuelo') {
+        document.getElementById('arenaModeLabel').textContent = 'CAROL PITCH & BEAT';
+        renderCarolRhythmStage(stage);
+      } else if (cat === 'Season 17 Superlatives') {
+        document.getElementById('arenaModeLabel').textContent = 'DORM TRIVIA BUZZER';
+        renderTriviaBuzzerStage(stage);
+      } else if (cat === 'Dorm Hallway & Court') {
+        document.getElementById('arenaModeLabel').textContent = 'SANTA FREE-THROW';
+        renderCourtShotStage(stage);
+      } else {
+        document.getElementById('arenaModeLabel').textContent = '2027 SPARKLER TAP';
+        renderTargetCatchStage(stage, ['🎆', '✨', '🍇', '🕛', '🥂']);
+      }
+
+      // Rival AI opponent scores dynamically every 1.1s
+      arenaRivalInterval = setInterval(() => {
+        if (!arenaMatchActive) return;
+        const gain = Math.random() > 0.35 ? (Math.floor(Math.random() * 2) + 1) : 0;
+        arenaRivalPts += gain;
+        updateArenaScoresUI();
+      }, 1100);
+
+      // 15-Second Countdown Timer
+      arenaMatchInterval = setInterval(() => {
+        if (!arenaMatchActive) return;
+        arenaTimeRemaining--;
+        document.getElementById('arenaTimerDisplay').textContent = `${arenaTimeRemaining}s`;
+        if (arenaTimeRemaining <= 0) {
+          finishLiveDormMatch();
+        }
+      }, 1000);
+    }
+
+    // ENGINE 1 & 6: Moving Target Tap (North Pole Door Wars & Midnight Countdown)
+    function renderTargetCatchStage(stage, icons) {
+      stage.innerHTML = `
+        <p class="text-xs text-goldBright font-bold mb-2">Tap the glowing holiday items as fast as you can! (+2 pts each)</p>
+        <div id="targetArenaBox" class="relative w-full h-40 bg-evergreenDark/90 rounded-xl border border-antiqueGold/40 overflow-hidden"></div>
+      `;
+      const spawnTarget = () => {
+        if (!arenaMatchActive) return;
+        const box = document.getElementById('targetArenaBox');
+        if (!box) return;
+        box.innerHTML = '';
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const icon = icons[Math.floor(Math.random() * icons.length)];
+        btn.textContent = icon;
+        btn.className = 'absolute text-3xl sm:text-4xl p-2 rounded-full bg-cranberry/80 border-2 border-goldBright shadow-lg transform transition active:scale-90 cursor-pointer';
+        btn.style.left = `${10 + Math.random() * 72}%`;
+        btn.style.top = `${10 + Math.random() * 58}%`;
+        btn.onclick = () => {
+          if (!arenaMatchActive) return;
+          arenaPlayerPts += 2;
+          updateArenaScoresUI();
+          playTone(659.25, 0.08, 'triangle', 0.6);
+          spawnTarget();
+        };
+        box.appendChild(btn);
+      };
+      spawnTarget();
+    }
+
+    // ENGINE 2: That Holiday Spirit Drink & Feast Matcher
+    function renderBartenderOrderStage(stage) {
+      const orders = [
+        { name: 'Gin Galaxy (18+ Blue Tag)', icon: '🍸' },
+        { name: 'Tequila Sunrise (18+ Blue Tag)', icon: '🍹' },
+        { name: 'Tia Marie Zombie (18+ Blue Tag)', icon: '🧟' },
+        { name: 'Lemon Iced Tea (All Dormers)', icon: '🍋' }
+      ];
+      const nextOrder = () => {
+        if (!arenaMatchActive) return;
+        const target = orders[Math.floor(Math.random() * orders.length)];
+        stage.innerHTML = `
+          <p class="text-[11px] uppercase tracking-wider text-cream/80">Dormer Order Request:</p>
+          <p class="font-serifDisplay font-bold text-lg text-goldBright my-1">${target.icon} Serve: ${target.name}</p>
+          <div class="grid grid-cols-2 gap-2 w-full mt-2">
+            ${orders.map(o => `
+              <button type="button" onclick="handleBartenderPick('${o.name}', '${target.name}')" class="p-2 rounded-xl bg-cream hover:bg-goldBright text-evergreenDark font-bold text-xs transition">
+                ${o.icon} ${o.name.split(' (')[0]}
+              </button>
+            `).join('')}
+          </div>
+        `;
+      };
+      window.handleBartenderPick = (picked, expected) => {
+        if (!arenaMatchActive) return;
+        if (picked === expected) {
+          arenaPlayerPts += 3;
+          playTone(783.99, 0.1, 'triangle', 0.7);
+        } else {
+          arenaPlayerPts = Math.max(0, arenaPlayerPts - 1);
+          playTone(196, 0.12, 'sawtooth', 0.4);
+        }
+        updateArenaScoresUI();
+        nextOrder();
+      };
+      nextOrder();
+    }
+
+    // ENGINE 3: Voices of Consuelo Musical Note & Choir Harmony Pad
+    function renderCarolRhythmStage(stage) {
+      const notes = [
+        { label: 'DO (C5)', freq: 523.25 },
+        { label: 'MI (E5)', freq: 659.25 },
+        { label: 'SOL (G5)', freq: 783.99 },
+        { label: 'LA (A5)', freq: 880.00 }
+      ];
+      let targetIdx = Math.floor(Math.random() * notes.length);
+      const drawPad = () => {
+        if (!arenaMatchActive) return;
+        stage.innerHTML = `
+          <p class="text-xs text-cream/85 mb-2">Hit the glowing choir harmony note for <strong>Voices of Consuelo</strong>! (+2 pts)</p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 w-full">
+            ${notes.map((n, i) => `
+              <button type="button" onclick="hitCarolNote(${i})" class="py-4 px-2 rounded-xl font-bold text-xs border-2 transition ${
+                i === targetIdx
+                  ? 'bg-goldBright text-evergreenDark border-white scale-105 shadow-lg'
+                  : 'bg-evergreenDark text-cream border-antiqueGold/40 opacity-75'
+              }">
+                🎵 ${n.label}
+              </button>
+            `).join('')}
+          </div>
+        `;
+      };
+      window.hitCarolNote = (idx) => {
+        if (!arenaMatchActive) return;
+        playTone(notes[idx].freq, 0.14, 'triangle', 0.8);
+        if (idx === targetIdx) {
+          arenaPlayerPts += 2;
+          targetIdx = Math.floor(Math.random() * notes.length);
+          updateArenaScoresUI();
+          drawPad();
+        }
+      };
+      drawPad();
+    }
+
+    // ENGINE 4: Season 17 Casa Consuelo Rapid Trivia Buzzer
+    function renderTriviaBuzzerStage(stage) {
+      let qIndex = Math.floor(Math.random() * dormChristmasTriviaBank.length);
+      const askNext = () => {
+        if (!arenaMatchActive) return;
+        const item = dormChristmasTriviaBank[qIndex % dormChristmasTriviaBank.length];
+        qIndex++;
+        stage.innerHTML = `
+          <p class="font-bold text-sm text-goldBright mb-2">❓ ${item.q}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 w-full">
+            ${item.opts.map((opt, idx) => `
+              <button type="button" onclick="answerDormTrivia(${idx}, ${item.ans})" class="p-2 rounded-xl bg-cream hover:bg-goldBright text-evergreenDark font-bold text-xs text-left transition">
+                ${String.fromCharCode(65 + idx)}. ${opt}
+              </button>
+            `).join('')}
+          </div>
+        `;
+      };
+      window.answerDormTrivia = (picked, correct) => {
+        if (!arenaMatchActive) return;
+        if (picked === correct) {
+          arenaPlayerPts += 4;
+          playTone(880, 0.12, 'triangle', 0.75);
+        } else {
+          playTone(180, 0.14, 'sawtooth', 0.4);
+        }
+        updateArenaScoresUI();
+        askNext();
+      };
+      askNext();
+    }
+
+    // ENGINE 5: Casa Consuelo Basketball Court Santa Free-Throw
+    function renderCourtShotStage(stage) {
+      let hoopPos = 50;
+      let dir = 1;
+      stage.innerHTML = `
+        <p class="text-xs text-goldBright font-bold mb-2">Shoot when the moving basketball aligns inside the hoop! (+3 pts)</p>
+        <div class="w-full h-14 bg-evergreenDark rounded-xl border border-antiqueGold relative flex items-center justify-center overflow-hidden">
+          <div class="w-16 h-full bg-cranberry/50 border-x-2 border-goldBright flex items-center justify-center text-xs font-bold text-goldBright">HOOP</div>
+          <div id="movingBall" class="absolute text-2xl transition-none" style="left: 50%;">🏀</div>
+        </div>
+        <button type="button" onclick="shootCourtBall()" class="mt-3 px-6 py-2.5 rounded-xl bg-goldBright hover:bg-antiqueGold text-evergreenDark font-black text-sm shadow">
+          🏀 SHOOT FREE-THROW!
+        </button>
+      `;
+      const ballTimer = setInterval(() => {
+        if (!arenaMatchActive) {
+          clearInterval(ballTimer);
+          return;
+        }
+        hoopPos += dir * 4.5;
+        if (hoopPos >= 88 || hoopPos <= 6) dir *= -1;
+        const el = document.getElementById('movingBall');
+        if (el) el.style.left = `${hoopPos}%`;
+      }, 35);
+
+      window.shootCourtBall = () => {
+        if (!arenaMatchActive) return;
+        if (hoopPos >= 38 && hoopPos <= 58) {
+          arenaPlayerPts += 3;
+          playTone(783.99, 0.14, 'triangle', 0.8);
+          document.getElementById('arenaResultOutput').textContent = '🔥 SWISH! +3 Points!';
+        } else {
+          playTone(220, 0.1, 'sawtooth', 0.4);
+          document.getElementById('arenaResultOutput').textContent = 'Rim out! Aim for the center HOOP zone!';
+        }
+        updateArenaScoresUI();
+      };
+    }
+
+    function finishLiveDormMatch() {
+      stopArenaTimers();
+      const rival = document.getElementById('arenaRivalName').textContent.replace('VS: ', '');
+      const won = arenaPlayerPts >= arenaRivalPts;
+      playSFX(won ? 'fanfare' : 'sleigh');
+      if (won) launchGrandFinale();
+
+      const stage = document.getElementById('arenaInteractiveStage');
+      stage.innerHTML = `
+        <div class="py-2">
+          <p class="text-3xl mb-1">${won ? '🏆🎉' : '⭐🎄'}</p>
+          <h4 class="font-serifDisplay font-black text-2xl text-goldBright">
+            ${won ? `YOU DEFEATED ${rival}!` : `CLOSE MATCH VS ${rival}!`}
+          </h4>
+          <p class="text-sm text-white mt-1">
+            Final Score: <strong>You ${arenaPlayerPts}</strong> — <strong>${rival} ${arenaRivalPts}</strong>
+          </p>
+          <p class="text-xs text-emerald-300 mt-2">
+            ${won ? `Show this Victory Screen + your PDF Receipt to claim: ${currentArenaGame.prize}!` : 'Click Rematch Rival below to play again anytime with your Paid Pass!'}
+          </p>
+        </div>
+      `;
+      document.getElementById('arenaResultOutput').textContent = won
+        ? `VICTORY! Prize Unlocked: ${currentArenaGame.prize}`
+        : 'Match Complete! Try a Rematch to beat your rival!';
+    }
+
+    // =========================================================================
+    // 8D. SEPARATED SIDEBAR: 20 COMPLETELY DIFFERENT CASA CONSUELO GAMES
+    // =========================================================================
+    const separated20Games = [
+      { id: 201, code: 'S-01', title: 'Bunk Bed Pillow Vault', engine: 'vault', rival: 'Cholo', prize: 'Plush Pillow', desc: 'Tap when the vault bar is in the GOLDEN zone!' },
+      { id: 202, code: 'S-02', title: 'Santa Sleigh Speed Mash', engine: 'mash', rival: 'Clyde', prize: 'Sleigh Bell Pin', desc: 'Mash the SLEIGH pedal fast to pull gifts across the snow!' },
+      { id: 203, code: 'S-03', title: 'Blue Tag Bouncer Check', engine: 'bouncer', rival: 'David', prize: 'VIP Bar Pass', desc: 'Approve 18+ Blue Tag dormers & reject underage/no-tag!' },
+      { id: 204, code: 'S-04', title: 'Christmas Tree Light Wire', engine: 'wire', rival: 'Mikhaella', prize: 'Fairy Light Set', desc: 'Click only LIT bulbs before they burn out!' },
+      { id: 205, code: 'S-05', title: 'Reindeer Nose Red-Light', engine: 'redlight', rival: 'Pearl', prize: 'Rudolph Keychain', desc: 'DASH when Rudolph glows GREEN, FREEZE on RED!' },
+      { id: 206, code: 'S-06', title: 'Bibingka Oven Heat Gauge', engine: 'oven', rival: 'Ashley', prize: 'Bibingka Slice', desc: 'Keep the stove needle inside 350°C–450°C!' },
+      { id: 207, code: 'S-07', title: 'Dorm Curfew Door Lock', engine: 'lock', rival: 'Jerson', prize: 'Curfew Pass', desc: 'Click the lock right when the dial hits 12!' },
+      { id: 208, code: 'S-08', title: 'Star Parol Balance Beam', engine: 'balance', rival: 'Christine', prize: 'Mini Parol', desc: 'Steer Left/Right to keep the star parol centered!' },
+      { id: 209, code: 'S-09', title: 'Snowball Dodge & Duck', engine: 'dodge', rival: 'Nathaniel', prize: 'Snowball Pack', desc: 'Duck LOW snowballs & JUMP HIGH snowballs!' },
+      { id: 210, code: 'S-10', title: 'Choir Conductor Baton', engine: 'baton', rival: 'Arthur', prize: 'Choir Badge', desc: 'Follow the conductor beat pattern: 1 → 2 → 3 → 4!' },
+      { id: 211, code: 'S-11', title: 'Gingerbread Frosting Pipe', engine: 'pipe', rival: 'Amber', prize: 'Cookie Box', desc: 'Press PIPE when the cookie passes under the icing nozzle!' },
+      { id: 212, code: 'S-12', title: 'Superlative Ballot Sort', engine: 'sort', rival: 'Regio', prize: 'Ballot Pen', desc: 'Tap ONLY Season 17 categories (Mr. Consuelo, Best Hair)!' },
+      { id: 213, code: 'S-13', title: 'Hot Cocoa Marshmallow Drop', engine: 'cocoa', rival: 'Euri', prize: 'Cocoa Mug', desc: 'Drop marshmallows into the mug when it aligns!' },
+      { id: 214, code: 'S-14', title: 'Yearbook Shutter Snap', engine: 'shutter', rival: 'Kyrie', prize: 'Yearbook Frame', desc: 'SNAP the camera right when everyone smiles!' },
+      { id: 215, code: 'S-15', title: 'Candy Cane Hook Snag', engine: 'hook', rival: 'Ethan', prize: 'Candy Cane', desc: 'Snag swinging candy canes without hitting thorn holly!' },
+      { id: 216, code: 'S-16', title: 'Midnight Grape Goblet', engine: 'grapes', rival: 'Cyrus', prize: '12 Grapes Charm', desc: 'Catch falling lucky grapes—skip rotten coal!' },
+      { id: 217, code: 'S-17', title: 'Gift Wrap Ribbon Cut', engine: 'ribbon', rival: 'Ianna', prize: 'Gift Voucher', desc: 'Slice the ribbon right at the center bow mark!' },
+      { id: 218, code: 'S-18', title: 'Jingle Bell Pitch Tune', engine: 'tune', rival: 'Vianca', prize: 'Bell Chime', desc: 'Match the target note HIGH or LOW!' },
+      { id: 219, code: 'S-19', title: 'Court Half-Court Wind Gust', engine: 'wind', rival: 'Prince', prize: 'Jersey Keyring', desc: 'Compensate for left/right court wind before shooting!' },
+      { id: 220, code: 'S-20', title: '2027 Fireworks Fuse Light', engine: 'fuse', rival: 'All Finalists', prize: 'Grand Sparkler', desc: 'Tap sparks to race the fuse to the 2027 mortar!' }
+    ];
+
+    function toggleSidebar20Games(forceState = null) {
+      const drawer = document.getElementById('sidebar20Games');
+      if (!drawer) return;
+      const shouldOpen = forceState !== null ? forceState : drawer.classList.contains('translate-x-full');
+      if (shouldOpen) {
+        drawer.classList.remove('translate-x-full');
+        playSFX('sleigh');
+      } else {
+        drawer.classList.add('translate-x-full');
+      }
+    }
+
+    function renderSidebar20Games() {
+      const list = document.getElementById('sidebar20GamesList');
+      if (!list) return;
+      list.innerHTML = separated20Games.map(g => `
+        <div class="bg-evergreen/85 border border-antiqueGold/40 rounded-2xl p-3 flex items-center justify-between gap-2 hover:border-goldBright transition">
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5">
+              <span class="px-1.5 py-0.5 rounded bg-cranberry text-white font-mono text-[10px] font-bold">${g.code}</span>
+              <span class="text-[10px] text-goldBright font-semibold truncate">vs ${g.rival}</span>
+            </div>
+            <p class="font-serifDisplay font-bold text-sm text-white truncate mt-0.5">${g.title}</p>
+            <p class="text-[11px] text-cream/75 leading-tight mt-0.5">${g.desc}</p>
+          </div>
+          <button type="button" onclick="launchSeparated20Game(${g.id})" class="shrink-0 px-3 py-2 rounded-xl bg-goldBright hover:bg-antiqueGold text-evergreenDark font-black text-xs shadow transition">
+            Play
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function launchSeparated20Game(id) {
+      const item = separated20Games.find(g => g.id === id);
+      if (!item) return;
+      toggleSidebar20Games(false);
+      unlockedGameIds.add(item.id);
+      currentArenaGame = {
+        id: item.id,
+        title: `${item.code}: ${item.title}`,
+        category: `Separated 20-Game Arcade (${item.engine.toUpperCase()})`,
+        mechanics: item.desc,
+        players: `You vs ${item.rival}`,
+        prize: item.prize,
+        uniqueEngine: item.engine
+      };
+
+      document.getElementById('arenaBadge').textContent = `Separated 20-Game • ${item.code}`;
+      document.getElementById('arenaGameTitle').textContent = item.title;
+      document.getElementById('arenaGameCategory').textContent = `Unique Mechanic: ${item.engine.toUpperCase()}`;
+      document.getElementById('arenaGameMechanics').textContent = item.desc;
+      document.getElementById('arenaPlayers').textContent = `You vs ${item.rival}`;
+      document.getElementById('arenaPrize').textContent = item.prize;
+      document.getElementById('arenaPlayerScore').textContent = '0';
+      document.getElementById('arenaRivalScore').textContent = '0';
+      document.getElementById('arenaRivalName').textContent = `VS: ${item.rival.toUpperCase()}`;
+      document.getElementById('arenaTimerDisplay').textContent = '15s';
+      document.getElementById('arenaResultOutput').textContent = '';
+
+      const modal = document.getElementById('playGameArenaModal');
+      activeDissolvingDialogs.delete('playGameArenaModal');
+      modal.classList.remove('hidden', 'dialog-firework-dissolve');
+      startLiveDormMatch();
+    }
+
+    function renderSeparated20GameEngine(stage, game) {
+      const eng = game.uniqueEngine;
+
+      // 1. Timing Bar (vault, lock, ribbon)
+      if (eng === 'vault' || eng === 'lock' || eng === 'ribbon') {
+        let pos = 0, dir = 1;
+        stage.innerHTML = `
+          <p class="text-xs text-goldBright font-bold mb-2">${game.desc}</p>
+          <div class="w-full h-8 bg-evergreenDark rounded-full border-2 border-antiqueGold relative overflow-hidden">
+            <div class="absolute top-0 bottom-0 left-[40%] w-[20%] bg-emerald-400/45 border-x-2 border-goldBright"></div>
+            <div id="timingMarker" class="absolute top-0 bottom-0 w-3 bg-cranberryBright rounded-full shadow" style="left:0%"></div>
+          </div>
+          <button type="button" onclick="triggerTimingHit()" class="mt-3 px-6 py-2.5 rounded-xl bg-goldBright text-evergreenDark font-black text-sm">⚡ LOCK IN NOW!</button>
+        `;
+        const t = setInterval(() => {
+          if (!arenaMatchActive) return clearInterval(t);
+          pos += dir * 4;
+          if (pos >= 96 || pos <= 0) dir *= -1;
+          const m = document.getElementById('timingMarker');
+          if (m) m.style.left = `${pos}%`;
+        }, 30);
+        window.triggerTimingHit = () => {
+          if (!arenaMatchActive) return;
+          if (pos >= 38 && pos <= 60) {
+            arenaPlayerPts += 3;
+            playTone(784, 0.1, 'triangle', 0.8);
+          } else {
+            playTone(170, 0.1, 'sawtooth', 0.4);
+          }
+          updateArenaScoresUI();
+        };
+        return;
+      }
+
+      // 2. Mash Counter (mash, fuse)
+      if (eng === 'mash' || eng === 'fuse') {
+        stage.innerHTML = `
+          <p class="text-xs text-goldBright font-bold mb-2">${game.desc}</p>
+          <button type="button" onclick="mashAction()" class="px-8 py-4 rounded-2xl bg-cranberry hover:bg-cranberryBright text-white font-black text-lg border-2 border-goldBright shadow-xl active:scale-95">
+            ${eng === 'mash' ? '🛷 MASH SLEIGH!' : '🧨 LIGHT FUSE SPARK!'}
+          </button>
+        `;
+        window.mashAction = () => {
+          if (!arenaMatchActive) return;
+          arenaPlayerPts += 1;
+          playTone(520 + (arenaPlayerPts % 6) * 60, 0.05, 'triangle', 0.5);
+          updateArenaScoresUI();
+        };
+        return;
+      }
+
+      // 3. Bouncer / Sort Filter (bouncer, sort)
+      if (eng === 'bouncer' || eng === 'sort') {
+        const goodItems = eng === 'bouncer'
+          ? ['18+ Dormer + Blue Tag', '21yo Dormer + Blue Tag', '19yo Dormer + Blue Tag']
+          : ['Mr. Consuelo', 'Best Hair', 'Resident Comedian'];
+        const badItems = eng === 'bouncer'
+          ? ['16yo Dormer (No Blue Tag)', '18+ Dormer (Forgot Tag)', 'Unregistered Guest']
+          : ['Best Pizza Topping', 'Fastest Typist', 'Tallest Bunk'];
+        const nextCard = () => {
+          if (!arenaMatchActive) return;
+          const isValid = Math.random() > 0.45;
+          const label = isValid
+            ? goodItems[Math.floor(Math.random() * goodItems.length)]
+            : badItems[Math.floor(Math.random() * badItems.length)];
+          stage.innerHTML = `
+            <p class="font-bold text-base text-white mb-3">Check: <span class="text-goldBright">"${label}"</span></p>
+            <div class="flex gap-3">
+              <button type="button" onclick="decideCheck(true, ${isValid})" class="px-5 py-2.5 rounded-xl bg-emerald-600 text-white font-bold text-xs">✅ ALLOW / MATCH</button>
+              <button type="button" onclick="decideCheck(false, ${isValid})" class="px-5 py-2.5 rounded-xl bg-cranberry text-white font-bold text-xs">❌ REJECT / SKIP</button>
+            </div>
+          `;
+        };
+        window.decideCheck = (pickedYes, actualYes) => {
+          if (!arenaMatchActive) return;
+          if (pickedYes === actualYes) {
+            arenaPlayerPts += 3;
+            playTone(660, 0.09, 'triangle', 0.7);
+          } else {
+            arenaPlayerPts = Math.max(0, arenaPlayerPts - 1);
+            playTone(180, 0.1, 'sawtooth', 0.4);
+          }
+          updateArenaScoresUI();
+          nextCard();
+        };
+        nextCard();
+        return;
+      }
+
+      // 4. Red-Light / Green-Light (redlight, shutter)
+      if (eng === 'redlight' || eng === 'shutter') {
+        let isGo = true;
+        const drawSignal = () => {
+          if (!arenaMatchActive) return;
+          stage.innerHTML = `
+            <p class="text-xs text-cream/80 mb-2">${game.desc}</p>
+            <div class="px-5 py-2 rounded-full font-black text-sm mb-3 ${isGo ? 'bg-emerald-500 text-evergreenDark' : 'bg-cranberryBright text-white'}">
+              ${isGo ? (eng === 'redlight' ? '🟢 RUDOLPH GREEN — TAP DASH!' : '📸 SMILES READY — SNAP NOW!') : (eng === 'redlight' ? '🔴 RUDOLPH RED — DO NOT TAP!' : '😑 BLINKING — WAIT!')}
+            </div>
+            <button type="button" onclick="signalAction(${isGo})" class="px-6 py-2.5 rounded-xl bg-goldBright text-evergreenDark font-black text-sm">
+              ${eng === 'redlight' ? '🏃 DASH!' : '📷 SNAP!'}
+            </button>
+          `;
+        };
+        window.signalAction = (wasGo) => {
+          if (!arenaMatchActive) return;
+          if (wasGo) {
+            arenaPlayerPts += 3;
+            playTone(740, 0.09, 'triangle', 0.75);
+          } else {
+            arenaPlayerPts = Math.max(0, arenaPlayerPts - 2);
+            playTone(150, 0.14, 'sawtooth', 0.5);
+          }
+          updateArenaScoresUI();
+        };
+        const sigTimer = setInterval(() => {
+          if (!arenaMatchActive) return clearInterval(sigTimer);
+          isGo = !isGo;
+          drawSignal();
+        }, 1400);
+        drawSignal();
+        return;
+      }
+
+      // 5. Sequence Stepper (baton, tune)
+      if (eng === 'baton' || eng === 'tune') {
+        let step = 1;
+        const drawSeq = () => {
+          if (!arenaMatchActive) return;
+          stage.innerHTML = `
+            <p class="text-xs text-goldBright font-bold mb-2">${game.desc}</p>
+            <p class="text-sm text-white mb-3">Next Beat / Note: <span class="px-2.5 py-1 rounded bg-cranberry font-black text-goldBright">STEP ${step}</span></p>
+            <div class="grid grid-cols-4 gap-2 w-full">
+              ${[1, 2, 3, 4].map(n => `
+                <button type="button" onclick="pressSeq(${n}, ${step})" class="py-3 rounded-xl bg-cream hover:bg-goldBright text-evergreenDark font-black text-sm">${n}</button>
+              `).join('')}
+            </div>
+          `;
+        };
+        window.pressSeq = (n, expected) => {
+          if (!arenaMatchActive) return;
+          if (n === expected) {
+            arenaPlayerPts += 2;
+            step = (step % 4) + 1;
+            playTone(440 + n * 110, 0.09, 'triangle', 0.7);
+            updateArenaScoresUI();
+            drawSeq();
+          } else {
+            playTone(190, 0.1, 'sawtooth', 0.4);
+          }
+        };
+        drawSeq();
+        return;
+      }
+
+      // 6. Balance / Gauge / Wind / Falling Catch (remaining unique engines)
+      let gauge = 50;
+      stage.innerHTML = `
+        <p class="text-xs text-goldBright font-bold mb-2">${game.desc}</p>
+        <div class="w-full h-7 bg-evergreenDark rounded-full border border-antiqueGold relative mb-3">
+          <div class="absolute top-0 bottom-0 left-[35%] w-[30%] bg-goldBright/35 border-x border-goldBright"></div>
+          <div id="balanceDot" class="absolute top-1 bottom-1 w-5 bg-goldBright rounded-full" style="left:48%"></div>
+        </div>
+        <div class="flex gap-3">
+          <button type="button" onclick="nudgeGauge(-12)" class="px-5 py-2.5 rounded-xl bg-cream text-evergreenDark font-black text-sm">⬅️ PULL LEFT</button>
+          <button type="button" onclick="nudgeGauge(12)" class="px-5 py-2.5 rounded-xl bg-cream text-evergreenDark font-black text-sm">PULL RIGHT ➡️</button>
+        </div>
+      `;
+      const driftLoop = setInterval(() => {
+        if (!arenaMatchActive) return clearInterval(driftLoop);
+        gauge += (Math.random() > 0.5 ? 6 : -6);
+        gauge = Math.max(4, Math.min(92, gauge));
+        const dot = document.getElementById('balanceDot');
+        if (dot) dot.style.left = `${gauge}%`;
+        if (gauge >= 35 && gauge <= 65) {
+          arenaPlayerPts += 1;
+          updateArenaScoresUI();
+        }
+      }, 280);
+      window.nudgeGauge = (delta) => {
+        if (!arenaMatchActive) return;
+        gauge = Math.max(4, Math.min(92, gauge + delta));
+        playTone(600, 0.06, 'sine', 0.5);
+        const dot = document.getElementById('balanceDot');
+        if (dot) dot.style.left = `${gauge}%`;
+      };
+    }
+
+    // =========================================================================
+    // 9. WINDOW INITIALIZATION
+    // =========================================================================
+    window.addEventListener('resize', () => {
+      resizeCanvases();
+      initFairyLights();
+    });
+
+    window.onload = function () {
+      resizeCanvases();
+      initFairyLights();
+      initSnow();
+      populateCategoryFilter();
+      renderSuperlativesTable();
+      renderPartyPlaylist();
+      renderGamesGrid();
+      renderSidebar20Games();
+      animateVisuals();
+      setTimeout(() => {
+        launchFireworkBurst(window.innerWidth * 0.3, window.innerHeight * 0.25);
+        launchFireworkBurst(window.innerWidth * 0.7, window.innerHeight * 0.25);
+      }, 600);
+    };
+  </script>
+</body>
+</html>
